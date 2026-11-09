@@ -1,0 +1,570 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Corsivo Multilingual 0.2.0\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: corsivo-multilingual\n"
+
+msgid "%s archive"
+msgstr "Archivio %s"
+
+msgid "A different address for each language."
+msgstr "Un indirizzo diverso per ogni lingua."
+
+msgid "AI translation"
+msgstr "Traduzione AI"
+
+msgid "Add language"
+msgstr "Aggiungi lingua"
+
+msgid "Add the languages your visitors can choose. Open a language to edit its details."
+msgstr "Aggiungi le lingue disponibili per i visitatori. Apri una lingua per modificarne i dettagli."
+
+msgid "Advanced"
+msgstr "Avanzate"
+
+msgid "Author archives"
+msgstr "Archivi autore"
+
+msgid "Automatic translation is optional. You can always translate content manually."
+msgstr "La traduzione automatica è facoltativa. Puoi sempre tradurre i contenuti manualmente."
+
+msgid "Changes saved."
+msgstr "Modifiche salvate."
+
+msgid "Choose a URL format and an unused language parameter."
+msgstr "Scegli un formato URL e un parametro della lingua non già utilizzato."
+
+msgid "Choose a language"
+msgstr "Scegli una lingua"
+
+msgid "Choose another default language before removing this one."
+msgstr "Prima di rimuovere questa lingua, impostane un’altra come predefinita."
+
+msgid "Choose how each language appears in your site addresses."
+msgstr "Scegli come indicare la lingua negli indirizzi del sito."
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Configure WordPress Connectors"
+msgstr "Configura i connettori WordPress"
+
+msgid "Configure a domain for every language."
+msgstr "Configura un dominio per ogni lingua."
+
+msgid "Configure at least one language."
+msgstr "Configura almeno una lingua."
+
+msgid "Content"
+msgstr "Contenuti"
+
+msgid "Content languages"
+msgstr "Lingue dei contenuti"
+
+msgid "Content types"
+msgstr "Tipi di contenuto"
+
+msgid "Custom language"
+msgstr "Lingua personalizzata"
+
+msgid "Default"
+msgstr "Predefinita"
+
+msgid "Default model"
+msgstr "Modello predefinito"
+
+msgid "Default provider"
+msgstr "Provider predefinito"
+
+msgid "Directories"
+msgstr "Sottocartelle"
+
+msgid "Display name"
+msgstr "Nome visualizzato"
+
+msgid "Domains or subdomains"
+msgstr "Domini o sottodomini"
+
+msgid "Each language code must be unique."
+msgstr "Ogni codice lingua deve essere univoco."
+
+msgid "Each language needs a WordPress locale and a name."
+msgstr "Ogni lingua richiede un locale WordPress e un nome."
+
+msgid "Each language needs a distinct domain."
+msgstr "Ogni lingua richiede un dominio diverso."
+
+msgid "Edit"
+msgstr "Modifica"
+
+msgid "Enable pretty permalinks before configuring language directories."
+msgstr "Attiva i permalink leggibili prima di configurare le sottocartelle delle lingue."
+
+msgid "Enter a domain to see the preview."
+msgstr "Inserisci un dominio per vedere l’anteprima."
+
+msgid "Enter a full URL for every language, including the installation path. Each domain must point to this WordPress site."
+msgstr "Inserisci un URL completo per ogni lingua, incluso il percorso di installazione. Ogni dominio deve puntare a questo sito WordPress."
+
+msgid "Existing content without a language assignment uses the default language."
+msgstr "I contenuti senza una lingua assegnata usano quella predefinita."
+
+msgid "For example: it_IT or en_US."
+msgstr "Per esempio: it_IT oppure en_US."
+
+msgid "For example: lang."
+msgstr "Per esempio: lang."
+
+msgid "Include the default language in the URL"
+msgstr "Includi la lingua predefinita nell’URL"
+
+msgid "Inspect or import WPML translations"
+msgstr "Controlla o importa le traduzioni WPML"
+
+msgid "Invalid AI provider or model identifier."
+msgstr "Il provider o il modello AI non è valido."
+
+msgid "Invalid language URL configuration."
+msgstr "La configurazione degli URL delle lingue non è valida."
+
+msgid "Invalid translatable object type."
+msgstr "Il tipo di contenuto da tradurre non è valido."
+
+msgid "Invalid translated URL base."
+msgstr "La base URL tradotta non è valida."
+
+msgid "Keep at least one language."
+msgstr "Mantieni almeno una lingua."
+
+msgid "Language"
+msgstr "Lingua"
+
+msgid "Language URLs"
+msgstr "URL delle lingue"
+
+msgid "Language codes must be unique URL-safe identifiers."
+msgstr "I codici lingua devono essere univoci e validi negli URL."
+
+msgid "Language domains"
+msgstr "Domini delle lingue"
+
+msgid "Language domains must be absolute HTTP URLs with the same installation path and no credentials or query."
+msgstr "I domini devono essere URL HTTP o HTTPS completi, con lo stesso percorso di installazione e senza credenziali o parametri."
+
+msgid "Language queries use the translation table and native WordPress cache."
+msgstr "Le query delle lingue usano la tabella delle traduzioni e la cache nativa di WordPress."
+
+msgid "Language query parameter"
+msgstr "Parametro della lingua"
+
+msgid "Language settings"
+msgstr "Impostazioni delle lingue"
+
+msgid "Language settings could not be saved."
+msgstr "Non è stato possibile salvare le impostazioni delle lingue."
+
+msgid "Languages"
+msgstr "Lingue"
+
+msgid "Languages and translations"
+msgstr "Lingue e traduzioni"
+
+msgid "Languages assigned to content cannot be removed."
+msgstr "Non puoi rimuovere una lingua già assegnata a dei contenuti."
+
+msgid "Leave empty to keep the original URL base."
+msgstr "Lascia vuoto per mantenere la base URL originale."
+
+msgid "Leave these fields empty to use the configured defaults."
+msgstr "Lascia vuoti questi campi per usare le impostazioni predefinite."
+
+msgid "Manage languages"
+msgstr "Gestisci le lingue"
+
+msgid "Manage the languages and translations of your site."
+msgstr "Gestisci le lingue e le traduzioni del sito."
+
+msgid "Model"
+msgstr "Modello"
+
+msgid "New language"
+msgstr "Nuova lingua"
+
+msgid "One site, with a path for each language."
+msgstr "Un sito, con un percorso per ogni lingua."
+
+msgid "Process next index batch"
+msgstr "Elabora il prossimo gruppo dell’indice"
+
+msgid "Provider"
+msgstr "Provider"
+
+msgid "Query parameter"
+msgstr "Parametro URL"
+
+msgid "Reassign existing content before removing its language."
+msgstr "Assegna un’altra lingua ai contenuti esistenti prima di rimuovere questa."
+
+msgid "Rebuild language index"
+msgstr "Ricostruisci l’indice delle lingue"
+
+msgid "Remove language"
+msgstr "Rimuovi lingua"
+
+msgid "Remove this language? Changes take effect when you save."
+msgstr "Rimuovere questa lingua? La modifica sarà applicata al salvataggio."
+
+msgid "Rename the existing content using this language prefix before enabling the language."
+msgstr "Rinomina il contenuto che usa questo prefisso prima di attivare la lingua."
+
+msgid "Save changes"
+msgstr "Salva modifiche"
+
+msgid "Saving."
+msgstr "Salvataggio…"
+
+msgid "Saving…"
+msgstr "Salvataggio…"
+
+msgid "Search"
+msgstr "Ricerca"
+
+msgid "Select a language before saving."
+msgstr "Seleziona una lingua prima di salvare."
+
+msgid "Select a language."
+msgstr "Seleziona una lingua."
+
+msgid "Select a language…"
+msgstr "Seleziona una lingua…"
+
+msgid "Selected content has a separate version for each language. Everything else stays shared."
+msgstr "I contenuti selezionati hanno una versione distinta per ogni lingua. Gli altri restano condivisi."
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "Shown in the language switcher."
+msgstr "Mostrato nel selettore della lingua."
+
+msgid "Site languages"
+msgstr "Lingue del sito"
+
+msgid "Taxonomies"
+msgstr "Tassonomie"
+
+msgid "The code stays fixed to preserve existing links."
+msgstr "Il codice resta fisso per conservare i collegamenti esistenti."
+
+msgid "The default language must be configured."
+msgstr "La lingua predefinita deve essere tra quelle configurate."
+
+msgid "The default language prefix must be enabled or disabled."
+msgstr "Il prefisso della lingua predefinita deve essere attivato o disattivato."
+
+msgid "The experimental language index is not enabled."
+msgstr "L’indice sperimentale delle lingue non è attivo."
+
+msgid "The language index is being built. Queries continue using the translation table until verification completes."
+msgstr "L’indice delle lingue è in preparazione. Le query continuano a usare la tabella delle traduzioni fino al termine della verifica."
+
+msgid "The language index is ready."
+msgstr "L’indice delle lingue è pronto."
+
+msgid "The language is added as a URL parameter."
+msgstr "La lingua viene aggiunta come parametro URL."
+
+msgid "This language prefix conflicts with an existing WordPress route."
+msgstr "Il prefisso della lingua è già usato da un percorso di WordPress."
+
+msgid "This object type cannot have independent translated posts."
+msgstr "Questo tipo di contenuto non supporta traduzioni indipendenti."
+
+msgid "Translatable object types must be a list."
+msgstr "I tipi di contenuto da tradurre devono essere un elenco."
+
+msgid "Translate an existing URL base using URL-safe path segments."
+msgstr "Traduci una base URL esistente usando segmenti validi per gli URL."
+
+msgid "Translate archive bases"
+msgstr "Traduci le basi degli archivi"
+
+msgid "Translate pages and posts directly in the WordPress editor, in the Translations panel."
+msgstr "Traduci pagine e articoli direttamente nell’editor WordPress, nel pannello Traduzioni."
+
+msgid "Translate strings"
+msgstr "Traduci stringhe"
+
+msgid "Translated URL bases must not overlap another content type, including in other languages."
+msgstr "Le basi URL tradotte non possono sovrapporsi a quelle di altri tipi di contenuto, anche in altre lingue."
+
+msgid "Translated URL bases must not overlap language prefixes or reserved WordPress routes."
+msgstr "Le basi URL tradotte non possono sovrapporsi ai prefissi delle lingue o ai percorsi riservati di WordPress."
+
+msgid "Translation tools"
+msgstr "Strumenti di traduzione"
+
+msgid "Translations"
+msgstr "Traduzioni"
+
+msgid "URL code"
+msgstr "Codice URL"
+
+msgid "URL preview"
+msgstr "Anteprima degli URL"
+
+msgid "URLs"
+msgstr "URL"
+
+msgid "Unknown content language."
+msgstr "Lingua del contenuto sconosciuta."
+
+msgid "Unsaved changes"
+msgstr "Modifiche non salvate"
+
+msgid "Use as the default language"
+msgstr "Usa come lingua predefinita"
+
+msgid "Used to identify this language in URLs."
+msgstr "Identifica la lingua negli URL."
+
+msgid "What to translate"
+msgstr "Cosa tradurre"
+
+msgid "WordPress locale"
+msgstr "Locale WordPress"
+
+msgid "You cannot manage translation settings."
+msgstr "Non hai i permessi per gestire le impostazioni delle traduzioni."
+
+msgid "%d language configured."
+msgid_plural "%d languages configured."
+msgstr[0] "%d lingua configurata."
+msgstr[1] "%d lingue configurate."
+
+#: includes/strings-screen.php:9 includes/strings-screen.php:86
+#: includes/strings.php:472 includes/strings.php:472
+msgid "String translations"
+msgstr "Traduzioni delle stringhe"
+
+#: includes/strings-screen.php:24
+msgid "Translation language"
+msgstr "Lingua di traduzione"
+
+#: includes/strings-screen.php:39 includes/strings-screen.php:116
+#: includes/strings-screen.php:134
+msgid "Original text"
+msgstr "Testo originale"
+
+#: includes/strings-screen.php:41
+msgid "Context:"
+msgstr "Contesto:"
+
+#: includes/strings-screen.php:42
+msgid "Plural"
+msgstr "Plurale"
+
+#: includes/strings-screen.php:43
+msgid "String details"
+msgstr "Dettagli della stringa"
+
+#: includes/strings-screen.php:44 includes/strings-screen.php:133
+msgid "Identifier"
+msgstr "Identificatore"
+
+#: includes/strings-screen.php:45
+msgid "Remove this string in all languages when saving"
+msgstr "Rimuovi questa stringa in tutte le lingue al salvataggio"
+
+#: includes/strings-screen.php:48 includes/strings-screen.php:52
+msgid "Translation"
+msgstr "Traduzione"
+
+#: includes/strings-screen.php:50
+msgid "Source changed. Review this translation."
+msgstr "Il testo originale è cambiato. Controlla questa traduzione."
+
+#: includes/strings-screen.php:52
+msgid "Form %d"
+msgstr "Forma %d"
+
+#: includes/strings-screen.php:74 includes/strings-screen.php:111
+#: includes/strings-screen.php:127
+msgid "Import catalog"
+msgstr "Importa catalogo"
+
+#: includes/strings-screen.php:74 includes/strings-screen.php:111
+#: includes/strings-screen.php:136
+msgid "Add string"
+msgstr "Aggiungi stringa"
+
+#: includes/strings-screen.php:86
+msgid "Translate interface texts registered by themes and plugins."
+msgstr "Traduci i testi dell’interfaccia registrati da temi e plugin."
+
+#: includes/strings-screen.php:90
+msgid "Catalog updated."
+msgstr "Catalogo aggiornato."
+
+#: includes/strings-screen.php:92
+msgid "String translation tools"
+msgstr "Strumenti per la traduzione delle stringhe"
+
+#: includes/strings-screen.php:106 includes/strings-screen.php:125
+#: includes/strings-screen.php:133
+msgid "Text domain"
+msgstr "Dominio di testo"
+
+#: includes/strings-screen.php:107
+msgid "Apply filters"
+msgstr "Applica filtri"
+
+#: includes/strings-screen.php:111
+msgid "No strings to translate yet"
+msgstr "Nessuna stringa da tradurre"
+
+#: includes/strings-screen.php:111
+msgid "Import a PO catalog or add a string manually. Registered texts will appear here."
+msgstr "Importa un catalogo PO oppure aggiungi una stringa manualmente. I testi registrati compariranno qui."
+
+#: includes/strings-screen.php:113
+msgid "%1$d–%2$d of %3$d strings"
+msgstr "%1$d–%2$d di %3$d stringhe"
+
+#: includes/strings-screen.php:116
+msgid "Translation · %s"
+msgstr "Traduzione · %s"
+
+#: includes/strings-screen.php:117
+msgid "Save translations"
+msgstr "Salva traduzioni"
+
+#: includes/strings-screen.php:119
+msgid "Translation pages"
+msgstr "Pagine delle traduzioni"
+
+#: includes/strings-screen.php:122
+msgid "Import PO catalog"
+msgstr "Importa catalogo PO"
+
+#: includes/strings-screen.php:122
+msgid "Choose the destination language, text domain and PO file."
+msgstr "Scegli la lingua di destinazione, il dominio di testo e il file PO."
+
+#: includes/strings-screen.php:125 includes/strings-screen.php:133
+msgid "The text domain used by the theme or plugin."
+msgstr "Il dominio di testo usato dal tema o dal plugin."
+
+#: includes/strings-screen.php:126
+msgid "PO file"
+msgstr "File PO"
+
+#: includes/strings-screen.php:126
+msgid "Imports up to 2,000 strings and their plural rules. Fuzzy translations remain untranslated."
+msgstr "Importa fino a 2.000 stringhe e le relative regole dei plurali. Le traduzioni contrassegnate come fuzzy restano da tradurre."
+
+#: includes/strings-screen.php:130
+msgid "Add a string"
+msgstr "Aggiungi una stringa"
+
+#: includes/strings-screen.php:130
+msgid "Register the original text, then translate it from the Translations section."
+msgstr "Registra il testo originale, poi traducilo dalla sezione Traduzioni."
+
+#: includes/strings-screen.php:133
+msgid "A stable name to identify this string."
+msgstr "Un nome stabile per identificare questa stringa."
+
+#: includes/strings-screen.php:135
+msgid "Context and plurals (optional)"
+msgstr "Contesto e plurali (facoltativi)"
+
+#: includes/strings-screen.php:135
+msgid "Context"
+msgstr "Contesto"
+
+#: includes/strings-screen.php:135
+msgid "Distinguishes identical texts with different meanings."
+msgstr "Distingue testi identici con significati diversi."
+
+#: includes/strings-screen.php:135
+msgid "Plural source, if needed"
+msgstr "Testo originale al plurale, se necessario"
+
+#: includes/strings-screen.php:140
+msgid "To translate pages and posts, use the Translations panel in the WordPress editor."
+msgstr "Per tradurre pagine e articoli, usa il pannello Traduzioni nell’editor WordPress."
+
+#: includes/strings.php:48
+msgid "The string catalog could not be created."
+msgstr "Impossibile creare il catalogo delle stringhe."
+
+#: includes/strings.php:70
+msgid "The string registration is not valid."
+msgstr "La registrazione della stringa non è valida."
+
+#: includes/strings.php:99 includes/strings.php:348 includes/strings.php:377
+#: includes/strings.php:396 includes/strings.php:485
+msgid "You cannot manage translation strings."
+msgstr "Non hai i permessi per gestire le stringhe da tradurre."
+
+#: includes/strings.php:119
+msgid "The string catalog could not be saved."
+msgstr "Impossibile salvare il catalogo delle stringhe."
+
+#: includes/strings.php:308
+msgid "A translation must preserve the original HTML markup."
+msgstr "La traduzione deve conservare il markup HTML originale."
+
+#: includes/strings.php:314 includes/strings.php:319
+msgid "A translation must preserve placeholders, shortcodes, and URLs."
+msgstr "La traduzione deve conservare segnaposto, shortcode e URL."
+
+#: includes/strings.php:327
+msgid "Supply all plural forms for this language."
+msgstr "Inserisci tutte le forme plurali previste per questa lingua."
+
+#: includes/strings.php:331
+msgid "The translated string is not valid."
+msgstr "La stringa tradotta non è valida."
+
+#: includes/strings.php:351
+msgid "The translation language is not configured."
+msgstr "La lingua di traduzione non è configurata."
+
+#: includes/strings.php:356 includes/strings.php:382
+msgid "The source string changed. Reload the translator before saving."
+msgstr "La stringa originale è cambiata. Ricarica la pagina delle traduzioni prima di salvare."
+
+#: includes/strings.php:367
+msgid "Another translation changed. Reload before saving."
+msgstr "Un’altra traduzione è cambiata. Ricarica la pagina prima di salvare."
+
+#: includes/strings.php:386
+msgid "The string could not be removed."
+msgstr "Impossibile rimuovere la stringa."
+
+#: includes/strings.php:399
+msgid "Choose a valid PO catalog smaller than 2 MB."
+msgstr "Scegli un catalogo PO valido di dimensioni inferiori a 2 MB."
+
+#: includes/strings.php:404
+msgid "The PO catalog is not valid or exceeds 2,000 strings."
+msgstr "Il catalogo PO non è valido oppure contiene più di 2.000 stringhe."
+
+#: includes/strings.php:411 includes/strings.php:422
+msgid "The catalog plural rule is not valid."
+msgstr "La regola dei plurali del catalogo non è valida."
+
+#: includes/strings.php:495
+msgid "Choose a PO file to import."
+msgstr "Scegli un file PO da importare."
+msgid "Texts"
+msgstr "Testi"
+
+msgid "Languages and settings"
+msgstr "Lingue e impostazioni"

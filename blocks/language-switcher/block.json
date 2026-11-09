@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "corsivo/language-switcher",
+  "version": "0.2.0",
+  "title": "Languages",
+  "category": "widgets",
+  "icon": "translation",
+  "textdomain": "corsivo-multilingual",
+  "attributes": {
+    "showCurrent": { "type": "boolean", "default": true },
+    "homeFallback": { "type": "boolean", "default": false }
+  },
+  "supports": { "html": false },
+  "editorScript": "corsivo-language-switcher"
+}

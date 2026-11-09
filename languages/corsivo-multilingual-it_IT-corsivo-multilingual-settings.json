@@ -1,0 +1,351 @@
+{
+    "translation-revision-date": "2026-10-25 00:00+0000",
+    "generator": "Corsivo Multilingual",
+    "domain": "corsivo-multilingual",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "corsivo-multilingual",
+                "lang": "it_IT",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "%s archive": [
+                "Archivio %s"
+            ],
+            "A different address for each language.": [
+                "Un indirizzo diverso per ogni lingua."
+            ],
+            "AI translation": [
+                "Traduzione AI"
+            ],
+            "Add language": [
+                "Aggiungi lingua"
+            ],
+            "Add the languages your visitors can choose. Open a language to edit its details.": [
+                "Aggiungi le lingue disponibili per i visitatori. Apri una lingua per modificarne i dettagli."
+            ],
+            "Advanced": [
+                "Avanzate"
+            ],
+            "Author archives": [
+                "Archivi autore"
+            ],
+            "Automatic translation is optional. You can always translate content manually.": [
+                "La traduzione automatica è facoltativa. Puoi sempre tradurre i contenuti manualmente."
+            ],
+            "Changes saved.": [
+                "Modifiche salvate."
+            ],
+            "Choose a URL format and an unused language parameter.": [
+                "Scegli un formato URL e un parametro della lingua non già utilizzato."
+            ],
+            "Choose a language": [
+                "Scegli una lingua"
+            ],
+            "Choose another default language before removing this one.": [
+                "Prima di rimuovere questa lingua, impostane un’altra come predefinita."
+            ],
+            "Choose how each language appears in your site addresses.": [
+                "Scegli come indicare la lingua negli indirizzi del sito."
+            ],
+            "Close": [
+                "Chiudi"
+            ],
+            "Configure WordPress Connectors": [
+                "Configura i connettori WordPress"
+            ],
+            "Configure a domain for every language.": [
+                "Configura un dominio per ogni lingua."
+            ],
+            "Configure at least one language.": [
+                "Configura almeno una lingua."
+            ],
+            "Content": [
+                "Contenuti"
+            ],
+            "Content languages": [
+                "Lingue dei contenuti"
+            ],
+            "Content types": [
+                "Tipi di contenuto"
+            ],
+            "Custom language": [
+                "Lingua personalizzata"
+            ],
+            "Default": [
+                "Predefinita"
+            ],
+            "Default model": [
+                "Modello predefinito"
+            ],
+            "Default provider": [
+                "Provider predefinito"
+            ],
+            "Directories": [
+                "Sottocartelle"
+            ],
+            "Display name": [
+                "Nome visualizzato"
+            ],
+            "Domains or subdomains": [
+                "Domini o sottodomini"
+            ],
+            "Each language code must be unique.": [
+                "Ogni codice lingua deve essere univoco."
+            ],
+            "Each language needs a WordPress locale and a name.": [
+                "Ogni lingua richiede un locale WordPress e un nome."
+            ],
+            "Each language needs a distinct domain.": [
+                "Ogni lingua richiede un dominio diverso."
+            ],
+            "Edit": [
+                "Modifica"
+            ],
+            "Enable pretty permalinks before configuring language directories.": [
+                "Attiva i permalink leggibili prima di configurare le sottocartelle delle lingue."
+            ],
+            "Enter a domain to see the preview.": [
+                "Inserisci un dominio per vedere l’anteprima."
+            ],
+            "Enter a full URL for every language, including the installation path. Each domain must point to this WordPress site.": [
+                "Inserisci un URL completo per ogni lingua, incluso il percorso di installazione. Ogni dominio deve puntare a questo sito WordPress."
+            ],
+            "Existing content without a language assignment uses the default language.": [
+                "I contenuti senza una lingua assegnata usano quella predefinita."
+            ],
+            "For example: it_IT or en_US.": [
+                "Per esempio: it_IT oppure en_US."
+            ],
+            "For example: lang.": [
+                "Per esempio: lang."
+            ],
+            "Include the default language in the URL": [
+                "Includi la lingua predefinita nell’URL"
+            ],
+            "Inspect or import WPML translations": [
+                "Controlla o importa le traduzioni WPML"
+            ],
+            "Invalid AI provider or model identifier.": [
+                "Il provider o il modello AI non è valido."
+            ],
+            "Invalid language URL configuration.": [
+                "La configurazione degli URL delle lingue non è valida."
+            ],
+            "Invalid translatable object type.": [
+                "Il tipo di contenuto da tradurre non è valido."
+            ],
+            "Invalid translated URL base.": [
+                "La base URL tradotta non è valida."
+            ],
+            "Keep at least one language.": [
+                "Mantieni almeno una lingua."
+            ],
+            "Language": [
+                "Lingua"
+            ],
+            "Language URLs": [
+                "URL delle lingue"
+            ],
+            "Language codes must be unique URL-safe identifiers.": [
+                "I codici lingua devono essere univoci e validi negli URL."
+            ],
+            "Language domains": [
+                "Domini delle lingue"
+            ],
+            "Language domains must be absolute HTTP URLs with the same installation path and no credentials or query.": [
+                "I domini devono essere URL HTTP o HTTPS completi, con lo stesso percorso di installazione e senza credenziali o parametri."
+            ],
+            "Language queries use the translation table and native WordPress cache.": [
+                "Le query delle lingue usano la tabella delle traduzioni e la cache nativa di WordPress."
+            ],
+            "Language query parameter": [
+                "Parametro della lingua"
+            ],
+            "Language settings": [
+                "Impostazioni delle lingue"
+            ],
+            "Language settings could not be saved.": [
+                "Non è stato possibile salvare le impostazioni delle lingue."
+            ],
+            "Languages": [
+                "Lingue"
+            ],
+            "Languages and translations": [
+                "Lingue e traduzioni"
+            ],
+            "Languages assigned to content cannot be removed.": [
+                "Non puoi rimuovere una lingua già assegnata a dei contenuti."
+            ],
+            "Leave empty to keep the original URL base.": [
+                "Lascia vuoto per mantenere la base URL originale."
+            ],
+            "Leave these fields empty to use the configured defaults.": [
+                "Lascia vuoti questi campi per usare le impostazioni predefinite."
+            ],
+            "Manage languages": [
+                "Gestisci le lingue"
+            ],
+            "Manage the languages and translations of your site.": [
+                "Gestisci le lingue e le traduzioni del sito."
+            ],
+            "Model": [
+                "Modello"
+            ],
+            "New language": [
+                "Nuova lingua"
+            ],
+            "One site, with a path for each language.": [
+                "Un sito, con un percorso per ogni lingua."
+            ],
+            "Process next index batch": [
+                "Elabora il prossimo gruppo dell’indice"
+            ],
+            "Provider": [
+                "Provider"
+            ],
+            "Query parameter": [
+                "Parametro URL"
+            ],
+            "Reassign existing content before removing its language.": [
+                "Assegna un’altra lingua ai contenuti esistenti prima di rimuovere questa."
+            ],
+            "Rebuild language index": [
+                "Ricostruisci l’indice delle lingue"
+            ],
+            "Remove language": [
+                "Rimuovi lingua"
+            ],
+            "Remove this language? Changes take effect when you save.": [
+                "Rimuovere questa lingua? La modifica sarà applicata al salvataggio."
+            ],
+            "Rename the existing content using this language prefix before enabling the language.": [
+                "Rinomina il contenuto che usa questo prefisso prima di attivare la lingua."
+            ],
+            "Save changes": [
+                "Salva modifiche"
+            ],
+            "Saving.": [
+                "Salvataggio…"
+            ],
+            "Saving…": [
+                "Salvataggio…"
+            ],
+            "Search": [
+                "Ricerca"
+            ],
+            "Select a language before saving.": [
+                "Seleziona una lingua prima di salvare."
+            ],
+            "Select a language.": [
+                "Seleziona una lingua."
+            ],
+            "Select a language…": [
+                "Seleziona una lingua…"
+            ],
+            "Selected content has a separate version for each language. Everything else stays shared.": [
+                "I contenuti selezionati hanno una versione distinta per ogni lingua. Gli altri restano condivisi."
+            ],
+            "Settings": [
+                "Impostazioni"
+            ],
+            "Shown in the language switcher.": [
+                "Mostrato nel selettore della lingua."
+            ],
+            "Site languages": [
+                "Lingue del sito"
+            ],
+            "Taxonomies": [
+                "Tassonomie"
+            ],
+            "The code stays fixed to preserve existing links.": [
+                "Il codice resta fisso per conservare i collegamenti esistenti."
+            ],
+            "The default language must be configured.": [
+                "La lingua predefinita deve essere tra quelle configurate."
+            ],
+            "The default language prefix must be enabled or disabled.": [
+                "Il prefisso della lingua predefinita deve essere attivato o disattivato."
+            ],
+            "The experimental language index is not enabled.": [
+                "L’indice sperimentale delle lingue non è attivo."
+            ],
+            "The language index is being built. Queries continue using the translation table until verification completes.": [
+                "L’indice delle lingue è in preparazione. Le query continuano a usare la tabella delle traduzioni fino al termine della verifica."
+            ],
+            "The language index is ready.": [
+                "L’indice delle lingue è pronto."
+            ],
+            "The language is added as a URL parameter.": [
+                "La lingua viene aggiunta come parametro URL."
+            ],
+            "This language prefix conflicts with an existing WordPress route.": [
+                "Il prefisso della lingua è già usato da un percorso di WordPress."
+            ],
+            "This object type cannot have independent translated posts.": [
+                "Questo tipo di contenuto non supporta traduzioni indipendenti."
+            ],
+            "Translatable object types must be a list.": [
+                "I tipi di contenuto da tradurre devono essere un elenco."
+            ],
+            "Translate an existing URL base using URL-safe path segments.": [
+                "Traduci una base URL esistente usando segmenti validi per gli URL."
+            ],
+            "Translate archive bases": [
+                "Traduci le basi degli archivi"
+            ],
+            "Translate pages and posts directly in the WordPress editor, in the Translations panel.": [
+                "Traduci pagine e articoli direttamente nell’editor WordPress, nel pannello Traduzioni."
+            ],
+            "Translate strings": [
+                "Traduci stringhe"
+            ],
+            "Translated URL bases must not overlap another content type, including in other languages.": [
+                "Le basi URL tradotte non possono sovrapporsi a quelle di altri tipi di contenuto, anche in altre lingue."
+            ],
+            "Translated URL bases must not overlap language prefixes or reserved WordPress routes.": [
+                "Le basi URL tradotte non possono sovrapporsi ai prefissi delle lingue o ai percorsi riservati di WordPress."
+            ],
+            "Translation tools": [
+                "Strumenti di traduzione"
+            ],
+            "Translations": [
+                "Traduzioni"
+            ],
+            "URL code": [
+                "Codice URL"
+            ],
+            "URL preview": [
+                "Anteprima degli URL"
+            ],
+            "URLs": [
+                "URL"
+            ],
+            "Unknown content language.": [
+                "Lingua del contenuto sconosciuta."
+            ],
+            "Unsaved changes": [
+                "Modifiche non salvate"
+            ],
+            "Use as the default language": [
+                "Usa come lingua predefinita"
+            ],
+            "Used to identify this language in URLs.": [
+                "Identifica la lingua negli URL."
+            ],
+            "What to translate": [
+                "Cosa tradurre"
+            ],
+            "WordPress locale": [
+                "Locale WordPress"
+            ],
+            "You cannot manage translation settings.": [
+                "Non hai i permessi per gestire le impostazioni delle traduzioni."
+            ],
+            "%d language configured.": [
+                "%d lingua configurata.",
+                "%d lingue configurate."
+            ]
+        }
+    }
+}

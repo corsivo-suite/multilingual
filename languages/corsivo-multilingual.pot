@@ -1,0 +1,1533 @@
+# Copyright (C) 2026 Salvatore Corsi
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Corsivo Multilingual 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/corsivo-multilingual\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-25T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WordPress POMO\n"
+"X-Domain: corsivo-multilingual\n"
+
+#. Plugin Name of the plugin
+#: corsivo-multilingual.php
+msgid "Corsivo Multilingual"
+msgstr ""
+
+#. Description of the plugin
+#: corsivo-multilingual.php
+msgid "Native WordPress translations with language-aware queries and URLs."
+msgstr ""
+
+#. Author of the plugin
+#: corsivo-multilingual.php
+msgid "Salvatore Corsi"
+msgstr ""
+
+#: corsivo-multilingual.php:73
+msgid "Network activation is not supported by this development version. Activate the plugin on individual sites."
+msgstr ""
+
+#: includes/ai.php:10 includes/translation-jobs.php:173
+msgid "Configure an AI provider in WordPress Connectors to enable translation."
+msgstr ""
+
+#: includes/ai.php:43 includes/strings.php:315 includes/strings.php:351
+msgid "The translation language is not configured."
+msgstr ""
+
+#: includes/ai.php:61
+msgid "The AI provider could not complete the translation."
+msgstr ""
+
+#: includes/editor.php:21
+msgid "The post is not available for translation."
+msgstr ""
+
+#: includes/editor.php:24 includes/editor.php:95
+msgid "You cannot edit this post."
+msgstr ""
+
+#: includes/editor.php:102 includes/editor.php:112
+msgid "You cannot edit the selected translation."
+msgstr ""
+
+#: includes/editor.php:108
+msgid "You cannot create this type of content."
+msgstr ""
+
+#: includes/editor.php:115 includes/editor.php:124
+msgid "Configure an AI provider before requesting a translation."
+msgstr ""
+
+#: includes/editor.php:121
+msgid "You cannot use the selected source post."
+msgstr ""
+
+#: includes/editor.php:139
+msgid "The source post is no longer available."
+msgstr ""
+
+#: includes/editor.php:145
+msgid "The translation action is invalid."
+msgstr ""
+
+#: includes/editor.php:199 includes/migration.php:610
+#: includes/term-editor.php:61 includes/strings-screen.php:74
+msgid "Translations"
+msgstr ""
+
+#: includes/editor.php:206 includes/migration.php:599 includes/settings.php:86
+#: includes/strings.php:504 includes/term-editor.php:49
+#: includes/term-editor.php:58
+msgid "Language"
+msgstr ""
+
+#: includes/editor.php:213
+msgid "The source changed since this translation was created or reviewed."
+msgstr ""
+
+#: includes/editor.php:216
+msgid "Mark as reviewed"
+msgstr ""
+
+#: includes/editor.php:219
+msgid "Some source terms or the parent page have no translation and were not copied."
+msgstr ""
+
+#: includes/editor.php:227 includes/term-editor.php:68
+#: includes/settings-screen.php:50 assets/settings.js:114
+msgid "Edit"
+msgstr ""
+
+#: includes/editor.php:228
+msgid "Unlink"
+msgstr ""
+
+#: includes/editor.php:230 includes/term-editor.php:70
+msgid "Create translation"
+msgstr ""
+
+#: includes/editor.php:231
+msgid "Link an existing post"
+msgstr ""
+
+#: includes/editor.php:231
+msgid "Existing post ID"
+msgstr ""
+
+#: includes/editor.php:232
+msgid "Link"
+msgstr ""
+
+#: includes/editor.php:234
+msgid "Translation unavailable for your account."
+msgstr ""
+
+#: includes/editor.php:239
+msgid "Translate the new draft with AI"
+msgstr ""
+
+#: includes/editor.php:242
+msgid "AI source"
+msgstr ""
+
+#: includes/editor.php:246
+msgid "Replace this draft with an AI translation"
+msgstr ""
+
+#: includes/editor.php:252
+#, php-format
+msgid "AI translation: %s"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:99
+msgid "Choose a configured storefront language."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:180
+#: includes/integrations/woocommerce.php:226
+msgid "Only simple and variable WooCommerce products can be translated."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:190
+msgid "Independent products cannot share a translation group. Create a translation from the original product."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:199
+msgid "Product translations share inventory and cannot be detached into independent products."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:213
+#: includes/integrations/woocommerce.php:294
+#: includes/integrations/woocommerce.php:389
+#: includes/integrations/woocommerce.php:413
+#: includes/integrations/woocommerce.php:431
+msgid "The original product is unavailable."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:286
+msgid "Products with translations must remain simple or variable products."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:297
+msgid "Change the product type on the original product."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:308
+msgid "Update inventory on the original product."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:395
+msgid "The requested quantity exceeds the shared inventory available for this product."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:488
+msgid "Shared product data"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:494
+msgid "Price, inventory, SKU, shipping and variations are managed on the original product."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:496
+msgid "Edit original product"
+msgstr ""
+
+#: includes/language-index.php:385
+msgid "A language index term is unavailable."
+msgstr ""
+
+#: includes/language-index.php:416
+msgid "The authoritative language could not be read."
+msgstr ""
+
+#: includes/language-index.php:426
+msgid "A stored language is no longer configured."
+msgstr ""
+
+#: includes/language-index.php:436
+msgid "The language index could not be synchronized."
+msgstr ""
+
+#: includes/language-index.php:538
+msgid "Enable the experimental language index before rebuilding it."
+msgstr ""
+
+#: includes/language-index.php:545
+msgid "The language index is being updated by another request."
+msgstr ""
+
+#: includes/language-index.php:567
+msgid "The index batch could not be read."
+msgstr ""
+
+#: includes/language-index.php:582
+msgid "The index changed during verification. The rebuild will restart."
+msgstr ""
+
+#: includes/language-index.php:592
+msgid "The index state changed during the batch. Retry the rebuild."
+msgstr ""
+
+#: includes/languages.php:52
+msgid "Unknown content language."
+msgstr ""
+
+#: includes/languages.php:128
+msgid "Invalid translated URL base."
+msgstr ""
+
+#: includes/languages.php:132
+msgid "Translate an existing URL base using URL-safe path segments."
+msgstr ""
+
+#: includes/languages.php:141
+msgid "Translated URL bases must not overlap language prefixes or reserved WordPress routes."
+msgstr ""
+
+#: includes/languages.php:146 includes/languages.php:151
+msgid "Translated URL bases must not overlap another content type, including in other languages."
+msgstr ""
+
+#: includes/languages.php:160
+msgid "Configure at least one language."
+msgstr ""
+
+#: includes/languages.php:164
+msgid "Language codes must be unique URL-safe identifiers."
+msgstr ""
+
+#: includes/languages.php:167
+msgid "Each language needs a WordPress locale and a name."
+msgstr ""
+
+#: includes/languages.php:171
+msgid "The default language must be configured."
+msgstr ""
+
+#: includes/languages.php:174
+msgid "The default language prefix must be enabled or disabled."
+msgstr ""
+
+#: includes/languages.php:177
+msgid "Choose a URL format and an unused language parameter."
+msgstr ""
+
+#: includes/languages.php:180
+msgid "Invalid language URL configuration."
+msgstr ""
+
+#: includes/languages.php:186
+msgid "Language domains must be absolute HTTP URLs with the same installation path and no credentials or query."
+msgstr ""
+
+#: includes/languages.php:190
+msgid "Each language needs a distinct domain."
+msgstr ""
+
+#: includes/languages.php:195
+msgid "Configure a domain for every language."
+msgstr ""
+
+#: includes/languages.php:203
+msgid "Invalid AI provider or model identifier."
+msgstr ""
+
+#: includes/languages.php:208
+msgid "Translatable object types must be a list."
+msgstr ""
+
+#: includes/languages.php:212
+msgid "Invalid translatable object type."
+msgstr ""
+
+#: includes/languages.php:215
+msgid "This object type cannot have independent translated posts."
+msgstr ""
+
+#: includes/languages.php:228
+msgid "Enable pretty permalinks before configuring language directories."
+msgstr ""
+
+#: includes/languages.php:244
+msgid "This language prefix conflicts with an existing WordPress route."
+msgstr ""
+
+#: includes/languages.php:250
+msgid "Rename the existing content using this language prefix before enabling the language."
+msgstr ""
+
+#: includes/languages.php:271
+msgid "Reassign existing content before removing its language."
+msgstr ""
+
+#: includes/languages.php:284
+msgid "Language settings could not be saved."
+msgstr ""
+
+#: includes/lifecycle.php:43
+msgid "Language queries use the translation table and native WordPress cache."
+msgstr ""
+
+#: includes/lifecycle.php:47
+msgid "The language index is ready."
+msgstr ""
+
+#: includes/lifecycle.php:47
+msgid "The language index is being built. Queries continue using the translation table until verification completes."
+msgstr ""
+
+#: includes/lifecycle.php:49
+msgid "Rebuild language index"
+msgstr ""
+
+#: includes/lifecycle.php:49
+msgid "Process next index batch"
+msgstr ""
+
+#: includes/lifecycle.php:54 includes/settings-screen.php:101
+msgid "You cannot manage translation settings."
+msgstr ""
+
+#: includes/lifecycle.php:58
+msgid "The experimental language index is not enabled."
+msgstr ""
+
+#: includes/media.php:28
+msgid "Choose an attachment and a configured language."
+msgstr ""
+
+#: includes/media.php:54
+msgid "Alternative text"
+msgstr ""
+
+#: includes/media.php:54
+msgid "Title"
+msgstr ""
+
+#: includes/media.php:54
+msgid "Caption"
+msgstr ""
+
+#: includes/media.php:54
+msgid "Description"
+msgstr ""
+
+#: includes/media.php:65
+msgid "Leave empty to use the original media text."
+msgstr ""
+
+#: includes/metadata.php:40
+msgid "A custom field could not be copied."
+msgstr ""
+
+#: includes/migration.php:45
+msgid "No WPML translation table was found."
+msgstr ""
+
+#: includes/migration.php:63
+msgid "The WPML source contains no languages."
+msgstr ""
+
+#: includes/migration.php:102
+msgid "This WPML post is missing or its type is not supported by this importer."
+msgstr ""
+
+#: includes/migration.php:111
+msgid "This WPML term is missing or its taxonomy is not configured."
+msgstr ""
+
+#: includes/migration.php:114
+msgid "This WPML element type cannot be imported."
+msgstr ""
+
+#: includes/migration.php:118
+msgid "A WPML language is not configured."
+msgstr ""
+
+#: includes/migration.php:181
+msgid "The source contains a parent in another language."
+msgstr ""
+
+#: includes/migration.php:185
+msgid "The source contains a child in another language."
+msgstr ""
+
+#: includes/migration.php:190
+msgid "The source contains duplicate slugs in the same language."
+msgstr ""
+
+#: includes/migration.php:206
+msgid "The source group is empty or exceeds the import batch limit."
+msgstr ""
+
+#: includes/migration.php:220
+msgid "The source group repeats a language or mixes native object types."
+msgstr ""
+
+#: includes/migration.php:227
+msgid "An existing Corsivo relationship conflicts with this WPML group."
+msgstr ""
+
+#: includes/migration.php:246
+msgid "An existing translation group contains objects outside this WPML group."
+msgstr ""
+
+#: includes/migration.php:300
+msgid "Migration requires InnoDB for its journal and translation tables."
+msgstr ""
+
+#: includes/migration.php:341 includes/migration.php:452
+msgid "Deactivate WPML before importing. Its tables and content will remain available."
+msgstr ""
+
+#: includes/migration.php:345 includes/migration.php:456
+#: includes/migration.php:504
+msgid "Another migration batch is running."
+msgstr ""
+
+#: includes/migration.php:350
+msgid "Roll back the current migration before starting another."
+msgstr ""
+
+#: includes/migration.php:413
+msgid "The migration transaction could not start."
+msgstr ""
+
+#: includes/migration.php:425
+msgid "The group was not imported because a relationship changed or a database write failed."
+msgstr ""
+
+#: includes/migration.php:432
+msgid "The migration group could not be committed."
+msgstr ""
+
+#: includes/migration.php:461
+msgid "Start a migration with an available WPML source first."
+msgstr ""
+
+#: includes/migration.php:464
+msgid "Language settings changed during migration. Roll back this run before starting another."
+msgstr ""
+
+#: includes/migration.php:472
+msgid "The source batch could not be read."
+msgstr ""
+
+#: includes/migration.php:509
+msgid "No migration is available to roll back."
+msgstr ""
+
+#: includes/migration.php:530
+msgid "The rollback transaction could not start."
+msgstr ""
+
+#: includes/migration.php:538
+msgid "A migration relationship could not be rolled back."
+msgstr ""
+
+#: includes/migration.php:544
+msgid "The rollback journal could not be saved."
+msgstr ""
+
+#: includes/migration.php:574 includes/migration.php:644
+msgid "WPML migration"
+msgstr ""
+
+#: includes/migration.php:579
+msgid "Inspect or import WPML translations"
+msgstr ""
+
+#: includes/migration.php:587
+msgid "Apply the proposed language and URL settings"
+msgstr ""
+
+#: includes/migration.php:595
+msgid "Proposed settings"
+msgstr ""
+
+#: includes/migration.php:599 includes/settings.php:87
+msgid "Locale"
+msgstr ""
+
+#: includes/migration.php:599 includes/strings.php:508 includes/strings.php:544
+#: includes/strings.php:548
+msgid "Domain"
+msgstr ""
+
+#: includes/migration.php:603 includes/settings.php:96
+msgid "Default language"
+msgstr ""
+
+#: includes/migration.php:607 includes/settings.php:101
+#: includes/settings-screen.php:142
+msgid "Directories"
+msgstr ""
+
+#: includes/migration.php:607 includes/settings.php:101
+#: includes/settings-screen.php:143
+msgid "Domains or subdomains"
+msgstr ""
+
+#: includes/migration.php:607 includes/settings.php:101
+#: includes/settings-screen.php:144
+msgid "Query parameter"
+msgstr ""
+
+#: includes/migration.php:608
+msgid "Language URLs:"
+msgstr ""
+
+#: includes/migration.php:609
+msgid "The default language has a URL prefix."
+msgstr ""
+
+#: includes/migration.php:609
+msgid "The default language has no URL prefix."
+msgstr ""
+
+#: includes/migration.php:610
+msgid "Read-only preview"
+msgstr ""
+
+#: includes/migration.php:610 includes/migration.php:631
+msgid "Source group"
+msgstr ""
+
+#: includes/migration.php:610
+msgid "Result"
+msgstr ""
+
+#: includes/migration.php:616
+msgid "Ready to import"
+msgstr ""
+
+#: includes/migration.php:624
+msgid "Import in progress"
+msgstr ""
+
+#: includes/migration.php:624
+msgid "Import complete"
+msgstr ""
+
+#: includes/migration.php:624
+msgid "Rollback in progress"
+msgstr ""
+
+#: includes/migration.php:624
+msgid "Rollback complete"
+msgstr ""
+
+#: includes/migration.php:625
+msgid "Migration progress"
+msgstr ""
+
+#: includes/migration.php:626
+#, php-format
+msgid "Groups processed: %1$d. Relationships created: %2$d. Groups requiring attention: %3$d."
+msgstr ""
+
+#: includes/migration.php:628
+#, php-format
+msgid "Relationships removed: %1$d. Changed or already missing relationships preserved: %2$d."
+msgstr ""
+
+#: includes/migration.php:631
+msgid "Issue"
+msgstr ""
+
+#: includes/migration.php:642 includes/migration.php:677
+msgid "You cannot manage translation migrations."
+msgstr ""
+
+#: includes/migration.php:644
+msgid "Inspect the source, then import existing post and term language relationships in resumable batches. Content, IDs and WPML tables are preserved. Rollback removes only relationships created by this run that have not changed; settings remain in place."
+msgstr ""
+
+#: includes/migration.php:656
+msgid "Inspect next groups"
+msgstr ""
+
+#: includes/migration.php:664
+msgid "Import next batch"
+msgstr ""
+
+#: includes/migration.php:666
+msgid "Start import"
+msgstr ""
+
+#: includes/migration.php:669
+msgid "Roll back next batch"
+msgstr ""
+
+#: includes/migration.php:685
+msgid "Unknown migration operation."
+msgstr ""
+
+#: includes/migration.php:687
+msgid "Migration progress saved."
+msgstr ""
+
+#: includes/navigation.php:253
+msgid "Menu locations by language"
+msgstr ""
+
+#: includes/navigation.php:259
+msgid "Use native assignment"
+msgstr ""
+
+#: includes/navigation.php:259
+msgid "No menu"
+msgstr ""
+
+#: includes/navigation.php:267
+msgid "Save language assignments"
+msgstr ""
+
+#: includes/navigation.php:274
+msgid "You cannot change menu locations."
+msgstr ""
+
+#: includes/queries.php:407
+msgid "Return content in the requested language, or all languages."
+msgstr ""
+
+#: includes/relationships.php:39
+msgid "The translation table could not be created."
+msgstr ""
+
+#: includes/relationships.php:195 includes/translations.php:88
+msgid "The requested language is not configured."
+msgstr ""
+
+#: includes/relationships.php:203
+msgid "The translation group is invalid."
+msgstr ""
+
+#: includes/relationships.php:212
+msgid "The translation group does not exist."
+msgstr ""
+
+#: includes/relationships.php:217
+msgid "Translations must have the same post type or taxonomy."
+msgstr ""
+
+#: includes/relationships.php:221
+msgid "This group already has a translation in that language."
+msgstr ""
+
+#: includes/relationships.php:235
+msgid "This object cannot be assigned a translation language."
+msgstr ""
+
+#: includes/relationships.php:274
+msgid "The translation relationship could not be saved. The group may already contain this language."
+msgstr ""
+
+#: includes/relationships.php:314
+msgid "The translation relationship could not be removed."
+msgstr ""
+
+#: includes/relationships.php:357
+msgid "Use a new post when creating a translation."
+msgstr ""
+
+#: includes/relationships.php:362
+msgid "This post type is not configured for translation."
+msgstr ""
+
+#: includes/relationships.php:371 includes/slugs.php:148
+msgid "The parent must use the same language."
+msgstr ""
+
+#: includes/relationships.php:394
+msgid "This taxonomy is not configured for translation."
+msgstr ""
+
+#: includes/relationships.php:422
+msgid "This term already exists in the requested language."
+msgstr ""
+
+#: includes/settings.php:23 includes/settings.php:25
+msgid "Settings"
+msgstr ""
+
+#: includes/settings.php:29 includes/settings.php:31
+msgid "Content languages"
+msgstr ""
+
+#: includes/settings.php:30 includes/settings.php:32
+msgid "Languages and translations"
+msgstr ""
+
+#: includes/settings.php:45 includes/settings.php:75 assets/settings.js:106
+msgid "Each language code must be unique."
+msgstr ""
+
+#: includes/settings.php:84
+msgid "Edit translations in the normal WordPress editor. Add a language using the empty row."
+msgstr ""
+
+#: includes/settings.php:87
+msgid "Code"
+msgstr ""
+
+#: includes/settings.php:87 includes/strings.php:548
+msgid "Name"
+msgstr ""
+
+#: includes/settings.php:87
+msgid "Domain URL"
+msgstr ""
+
+#: includes/settings.php:90
+msgid "Translated archive bases"
+msgstr ""
+
+#: includes/settings.php:100 includes/settings-screen.php:139
+msgid "Language URLs"
+msgstr ""
+
+#: includes/settings.php:104 includes/settings-screen.php:149
+msgid "Include the default language in the URL"
+msgstr ""
+
+#: includes/settings.php:105 includes/settings-screen.php:150
+msgid "Language query parameter"
+msgstr ""
+
+#: includes/settings.php:115
+msgid "Translatable content"
+msgstr ""
+
+#: includes/settings.php:115
+msgid "Translatable taxonomies"
+msgstr ""
+
+#: includes/settings.php:124 includes/settings-screen.php:159
+msgid "AI translation"
+msgstr ""
+
+#: includes/settings.php:124
+msgid "Configure credentials in WordPress Connectors. Leave provider and model blank to use the available defaults."
+msgstr ""
+
+#: includes/settings.php:125 includes/settings-screen.php:161
+msgid "Provider"
+msgstr ""
+
+#: includes/settings.php:125 includes/settings-screen.php:161
+msgid "Model"
+msgstr ""
+
+#: includes/slugs.php:163
+msgid "Move child pages before changing the parent language."
+msgstr ""
+
+#: includes/slugs.php:169
+msgid "This slug is already used in the target language."
+msgstr ""
+
+#: includes/strings.php:47 includes/strings.php:48
+msgid "The string catalog could not be created."
+msgstr ""
+
+#: includes/strings.php:68 includes/strings.php:70
+msgid "The string registration is not valid."
+msgstr ""
+
+#: includes/strings.php:87 includes/strings.php:312 includes/strings.php:351
+#: includes/strings.php:370 includes/strings.php:444 includes/strings.php:99
+#: includes/strings.php:348 includes/strings.php:377 includes/strings.php:396
+#: includes/strings.php:485
+msgid "You cannot manage translation strings."
+msgstr ""
+
+#: includes/strings.php:107 includes/strings.php:119
+msgid "The string catalog could not be saved."
+msgstr ""
+
+#: includes/strings.php:296 includes/strings.php:308
+msgid "A translation must preserve the original HTML markup."
+msgstr ""
+
+#: includes/strings.php:303 includes/strings.php:314 includes/strings.php:319
+msgid "A translation must preserve placeholders, shortcodes, and URLs."
+msgstr ""
+
+#: includes/strings.php:320 includes/strings.php:356 includes/strings.php:382
+msgid "The source string changed. Reload the translator before saving."
+msgstr ""
+
+#: includes/strings.php:324 includes/strings.php:327
+msgid "Supply all plural forms for this language."
+msgstr ""
+
+#: includes/strings.php:328 includes/strings.php:331
+msgid "The translated string is not valid."
+msgstr ""
+
+#: includes/strings.php:341 includes/strings.php:367
+msgid "Another translation changed. Reload before saving."
+msgstr ""
+
+#: includes/strings.php:360 includes/strings.php:386
+msgid "The string could not be removed."
+msgstr ""
+
+#: includes/strings.php:373 includes/strings.php:399
+msgid "Choose a valid PO catalog smaller than 2 MB."
+msgstr ""
+
+#: includes/strings.php:378 includes/strings.php:404
+msgid "The PO catalog is not valid or exceeds 2,000 strings."
+msgstr ""
+
+#: includes/strings.php:384 includes/strings.php:395 includes/strings.php:411
+#: includes/strings.php:422
+msgid "The catalog plural rule is not valid."
+msgstr ""
+
+#: includes/strings.php:432 includes/strings.php:496
+#: includes/strings-screen.php:9 includes/strings-screen.php:86
+#: includes/strings.php:472
+msgid "String translations"
+msgstr ""
+
+#: includes/strings.php:438 includes/strings.php:479
+msgid "Translate strings"
+msgstr ""
+
+#: includes/strings.php:454 includes/strings.php:495
+msgid "Choose a PO file to import."
+msgstr ""
+
+#: includes/strings.php:502
+msgid "Translations saved."
+msgstr ""
+
+#: includes/strings.php:512
+msgid "Filter"
+msgstr ""
+
+#: includes/strings.php:515 includes/strings.php:551
+msgid "Source"
+msgstr ""
+
+#: includes/strings.php:515 includes/strings-screen.php:48
+#: includes/strings-screen.php:52
+msgid "Translation"
+msgstr ""
+
+#: includes/strings.php:521 includes/strings-screen.php:41
+msgid "Context:"
+msgstr ""
+
+#: includes/strings.php:524
+msgid "Plural:"
+msgstr ""
+
+#: includes/strings.php:526
+msgid "Remove from catalog"
+msgstr ""
+
+#: includes/strings.php:529 includes/strings-screen.php:50
+msgid "Source changed. Review this translation."
+msgstr ""
+
+#: includes/strings.php:533 includes/strings-screen.php:52
+#, php-format
+msgid "Form %d"
+msgstr ""
+
+#: includes/strings.php:538 includes/strings-screen.php:117
+msgid "Save translations"
+msgstr ""
+
+#: includes/strings.php:542 includes/strings-screen.php:122
+msgid "Import PO catalog"
+msgstr ""
+
+#: includes/strings.php:544 includes/strings-screen.php:126
+msgid "Imports up to 2,000 strings and their plural rules. Fuzzy translations remain untranslated."
+msgstr ""
+
+#: includes/strings.php:545 includes/strings-screen.php:74
+#: includes/strings-screen.php:111 includes/strings-screen.php:127
+msgid "Import catalog"
+msgstr ""
+
+#: includes/strings.php:546
+msgid "Register a string"
+msgstr ""
+
+#: includes/strings.php:548 includes/strings-screen.php:135
+msgid "Context"
+msgstr ""
+
+#: includes/strings.php:551 includes/strings-screen.php:135
+msgid "Plural source, if needed"
+msgstr ""
+
+#: includes/strings.php:552
+msgid "Register string"
+msgstr ""
+
+#: includes/switcher.php:57 assets/switcher.js:8 includes/settings.php:36
+#: includes/settings-screen.php:105
+msgid "Languages"
+msgstr ""
+
+#: includes/term-editor.php:75
+msgid "Unlink this term"
+msgstr ""
+
+#: includes/term-editor.php:77
+msgid "Translation group: existing term ID"
+msgstr ""
+
+#: includes/term-editor.php:86
+msgid "Choose a valid term and translation language."
+msgstr ""
+
+#: includes/term-editor.php:132
+msgid "The term relationship changed. Reload and try again."
+msgstr ""
+
+#: includes/term-editor.php:165
+msgid "Choose a term in the same taxonomy and unlink the current term before changing groups."
+msgstr ""
+
+#: includes/term-editor.php:184
+msgid "You cannot create terms in this taxonomy."
+msgstr ""
+
+#: includes/terms.php:158 includes/terms.php:176
+msgid "The parent term must use the same language."
+msgstr ""
+
+#: includes/terms.php:172
+msgid "The term does not exist."
+msgstr ""
+
+#: includes/terms.php:180
+msgid "Move or reassign the child terms before changing this term language."
+msgstr ""
+
+#: includes/terms.php:184
+msgid "Another term already uses this slug in the target language."
+msgstr ""
+
+#: includes/translation-content.php:157
+msgid "Text translation requires the current WordPress HTML API."
+msgstr ""
+
+#: includes/translation-content.php:160
+msgid "The content is too large or contains reserved translation markers."
+msgstr ""
+
+#: includes/translation-content.php:174
+msgid "The AI response is not valid translation JSON."
+msgstr ""
+
+#: includes/translation-content.php:178
+msgid "The AI response does not match the requested segments."
+msgstr ""
+
+#: includes/translation-content.php:183
+msgid "The AI response contains missing, unknown, or duplicate segments."
+msgstr ""
+
+#: includes/translation-content.php:188
+msgid "The AI response contains unsupported markup or text."
+msgstr ""
+
+#: includes/translation-content.php:192
+msgid "The AI response changed a protected placeholder."
+msgstr ""
+
+#: includes/translation-content.php:196
+msgid "The AI response introduced an unknown placeholder."
+msgstr ""
+
+#: includes/translation-jobs.php:22 includes/translation-jobs.php:26
+msgid "The translation job does not exist."
+msgstr ""
+
+#: includes/translation-jobs.php:39
+msgid "You cannot edit this translation."
+msgstr ""
+
+#: includes/translation-jobs.php:72 includes/translation-jobs.php:80
+msgid "A translation is already being processed."
+msgstr ""
+
+#: includes/translation-jobs.php:97
+msgid "The source and translation are not valid posts."
+msgstr ""
+
+#: includes/translation-jobs.php:100
+msgid "You cannot edit the source and translation."
+msgstr ""
+
+#: includes/translation-jobs.php:103
+msgid "AI translations can only be written to a draft or pending translation."
+msgstr ""
+
+#: includes/translation-jobs.php:108
+msgid "The posts must be linked translations in different languages."
+msgstr ""
+
+#: includes/translation-jobs.php:112
+msgid "You cannot translate one of the selected custom fields."
+msgstr ""
+
+#: includes/translation-jobs.php:132
+msgid "The translation language or group changed while translating."
+msgstr ""
+
+#: includes/translation-jobs.php:155
+msgid "AI translation requires InnoDB for posts, postmeta, and translation relationships so concurrent edits can be protected."
+msgstr ""
+
+#: includes/translation-jobs.php:190
+msgid "The translation job could not be saved."
+msgstr ""
+
+#: includes/translation-jobs.php:232
+msgid "One text segment is too large for automatic translation. Split it into paragraphs first."
+msgstr ""
+
+#: includes/translation-jobs.php:255
+msgid "The provider is temporarily unavailable. The translation will be retried."
+msgstr ""
+
+#: includes/translation-jobs.php:282
+msgid "The source or translation changed. Start a new translation to use the latest content."
+msgstr ""
+
+#: includes/translation-jobs.php:286
+msgid "The translation exceeded its processing limit."
+msgstr ""
+
+#: includes/translation-jobs.php:338
+msgid "The translation could not be completed. The original content has been preserved."
+msgstr ""
+
+#: includes/translation-jobs.php:350
+msgid "The translation could not acquire a database transaction."
+msgstr ""
+
+#: includes/translation-jobs.php:355 includes/translation-jobs.php:367
+msgid "The source or translation changed while translating."
+msgstr ""
+
+#: includes/translation-jobs.php:386
+msgid "The translated draft could not be saved."
+msgstr ""
+
+#: includes/translations.php:60 includes/translations.php:65
+msgid "A translation is already being created. Try again shortly."
+msgstr ""
+
+#: includes/translations.php:85
+msgid "Save a post before creating its translation."
+msgstr ""
+
+#: includes/translations.php:126
+msgid "The translation could not be created."
+msgstr ""
+
+#: includes/translations.php:195
+msgid "Choose a different post of the same type."
+msgstr ""
+
+#: includes/translations.php:198
+msgid "The existing post must already use the selected language."
+msgstr ""
+
+#: includes/translations.php:209
+msgid "Unlink the existing post from its translation group first."
+msgstr ""
+
+#: includes/translations.php:239
+msgid "The post is not part of this translation group."
+msgstr ""
+
+#: includes/translations.php:249
+msgid "The translation relationship changed. Reload and try again."
+msgstr ""
+
+#: assets/switcher.js:9
+msgid "Show current language"
+msgstr ""
+
+#: assets/switcher.js:10
+msgid "Link missing translations to the language homepage"
+msgstr ""
+
+#: assets/switcher.js:13
+msgid "Language links appear here when viewing the site."
+msgstr ""
+
+#: blocks/language-switcher/block.json
+msgctxt "block title"
+msgid "Languages"
+msgstr ""
+
+#: includes/translation-jobs.php:416
+msgid "A translated custom field could not be saved."
+msgstr ""
+
+#: includes/translation-jobs.php:165
+msgid "AI translation requires InnoDB for posts, postmeta, options, and translation relationships so concurrent edits can be protected."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:320
+msgid "Manage variations on the original product."
+msgstr ""
+
+#: includes/migration.php:422
+msgid "The existing translation group could not be read."
+msgstr ""
+
+#: includes/migration.php:550
+msgid "The rollback journal could not be read. Retry this batch."
+msgstr ""
+
+#: includes/migration.php:439
+msgid "The translation group changed after validation. No relationships were imported."
+msgstr ""
+
+#: includes/translation-jobs.php:429
+msgid "The translation lock expired before saving."
+msgstr ""
+
+#: includes/relationships.php:277
+msgid "The translation relationship changed during the update. Reload and try again."
+msgstr ""
+
+#: includes/settings-screen.php:32
+msgid "%s archive"
+msgstr ""
+
+#: includes/settings-screen.php:143
+msgid "A different address for each language."
+msgstr ""
+
+#: includes/settings-screen.php:135
+msgid "Add language"
+msgstr ""
+
+#: includes/settings-screen.php:131
+msgid "Add the languages your visitors can choose. Open a language to edit its details."
+msgstr ""
+
+#: includes/settings-screen.php:108
+msgid "Advanced"
+msgstr ""
+
+#: includes/settings-screen.php:27
+msgid "Author archives"
+msgstr ""
+
+#: includes/settings-screen.php:159
+msgid "Automatic translation is optional. You can always translate content manually."
+msgstr ""
+
+msgid "Changes saved."
+msgstr ""
+
+#: includes/settings-screen.php:54
+msgid "Choose a language"
+msgstr ""
+
+#: assets/settings.js:105
+msgid "Choose another default language before removing this one."
+msgstr ""
+
+#: includes/settings-screen.php:139
+msgid "Choose how each language appears in your site addresses."
+msgstr ""
+
+#: assets/settings.js:114
+msgid "Close"
+msgstr ""
+
+#: includes/settings-screen.php:160
+msgid "Configure WordPress Connectors"
+msgstr ""
+
+#: includes/settings-screen.php:107
+msgid "Content"
+msgstr ""
+
+#: includes/settings-screen.php:156
+msgid "Content types"
+msgstr ""
+
+#: includes/settings-screen.php:59
+msgid "Custom language"
+msgstr ""
+
+#: includes/settings-screen.php:49
+msgid "Default"
+msgstr ""
+
+#: includes/settings-screen.php:161
+msgid "Default model"
+msgstr ""
+
+#: includes/settings-screen.php:161
+msgid "Default provider"
+msgstr ""
+
+#: includes/settings-screen.php:63
+msgid "Display name"
+msgstr ""
+
+#: assets/settings.js:83
+msgid "Enter a domain to see the preview."
+msgstr ""
+
+#: includes/settings-screen.php:151
+msgid "Enter a full URL for every language, including the installation path. Each domain must point to this WordPress site."
+msgstr ""
+
+#: includes/settings-screen.php:136
+msgid "Existing content without a language assignment uses the default language."
+msgstr ""
+
+#: includes/settings-screen.php:64
+msgid "For example: it_IT or en_US."
+msgstr ""
+
+#: includes/settings-screen.php:150
+msgid "For example: lang."
+msgstr ""
+
+#: assets/settings.js:105
+msgid "Keep at least one language."
+msgstr ""
+
+#: includes/settings-screen.php:151
+msgid "Language domains"
+msgstr ""
+
+#: includes/settings-screen.php:124 includes/strings-screen.php:85
+msgid "Language settings"
+msgstr ""
+
+#: includes/settings-screen.php:73
+msgid "Languages assigned to content cannot be removed."
+msgstr ""
+
+#: includes/settings-screen.php:68
+msgid "Leave empty to keep the original URL base."
+msgstr ""
+
+#: includes/settings-screen.php:161
+msgid "Leave these fields empty to use the configured defaults."
+msgstr ""
+
+#: includes/settings.php:60
+msgid "Manage languages"
+msgstr ""
+
+#: includes/settings-screen.php:122
+msgid "Manage the languages and translations of your site."
+msgstr ""
+
+#: includes/settings-screen.php:41 assets/settings.js:96
+msgid "New language"
+msgstr ""
+
+#: includes/settings-screen.php:142
+msgid "One site, with a path for each language."
+msgstr ""
+
+#: includes/settings-screen.php:73
+msgid "Remove language"
+msgstr ""
+
+#: assets/settings.js:130
+msgid "Remove this language? Changes take effect when you save."
+msgstr ""
+
+#: includes/settings-screen.php:122
+msgid "Save changes"
+msgstr ""
+
+msgid "Saving."
+msgstr ""
+
+#: assets/settings.js:187
+msgid "Saving…"
+msgstr ""
+
+#: includes/settings-screen.php:27
+msgid "Search"
+msgstr ""
+
+msgid "Select a language before saving."
+msgstr ""
+
+msgid "Select a language."
+msgstr ""
+
+#: includes/settings-screen.php:55
+msgid "Select a language…"
+msgstr ""
+
+#: includes/settings-screen.php:155
+msgid "Selected content has a separate version for each language. Everything else stays shared."
+msgstr ""
+
+#: includes/settings-screen.php:63
+msgid "Shown in the language switcher."
+msgstr ""
+
+#: includes/settings-screen.php:131
+msgid "Site languages"
+msgstr ""
+
+#: includes/settings-screen.php:156
+msgid "Taxonomies"
+msgstr ""
+
+#: includes/settings-screen.php:65
+msgid "The code stays fixed to preserve existing links."
+msgstr ""
+
+#: includes/settings-screen.php:144
+msgid "The language is added as a URL parameter."
+msgstr ""
+
+#: includes/settings-screen.php:68
+msgid "Translate archive bases"
+msgstr ""
+
+#: includes/settings-screen.php:166
+msgid "Translate pages and posts directly in the WordPress editor, in the Translations panel."
+msgstr ""
+
+#: includes/settings-screen.php:162
+msgid "Translation tools"
+msgstr ""
+
+#: includes/settings-screen.php:65
+msgid "URL code"
+msgstr ""
+
+#: includes/settings-screen.php:152
+msgid "URL preview"
+msgstr ""
+
+#: includes/settings-screen.php:106
+msgid "URLs"
+msgstr ""
+
+#: assets/settings.js:21 includes/strings-screen.php:117
+#: includes/strings-screen.php:127 includes/strings-screen.php:136
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/settings-screen.php:67
+msgid "Use as the default language"
+msgstr ""
+
+#: includes/settings-screen.php:65
+msgid "Used to identify this language in URLs."
+msgstr ""
+
+#: includes/settings-screen.php:155
+msgid "What to translate"
+msgstr ""
+
+#: includes/settings-screen.php:64
+msgid "WordPress locale"
+msgstr ""
+
+#: includes/settings.php:59
+msgid "%d language configured."
+msgid_plural "%d languages configured."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/strings-screen.php:24
+msgid "Translation language"
+msgstr ""
+
+#: includes/strings-screen.php:39 includes/strings-screen.php:116
+#: includes/strings-screen.php:134
+msgid "Original text"
+msgstr ""
+
+#: includes/strings-screen.php:42
+msgid "Plural"
+msgstr ""
+
+#: includes/strings-screen.php:43
+msgid "String details"
+msgstr ""
+
+#: includes/strings-screen.php:44 includes/strings-screen.php:133
+msgid "Identifier"
+msgstr ""
+
+#: includes/strings-screen.php:45
+msgid "Remove this string in all languages when saving"
+msgstr ""
+
+#: includes/strings-screen.php:74 includes/strings-screen.php:111
+#: includes/strings-screen.php:136
+msgid "Add string"
+msgstr ""
+
+#: includes/strings-screen.php:86
+msgid "Translate interface texts registered by themes and plugins."
+msgstr ""
+
+#: includes/strings-screen.php:90
+msgid "Catalog updated."
+msgstr ""
+
+#: includes/strings-screen.php:92
+msgid "String translation tools"
+msgstr ""
+
+#: includes/strings-screen.php:106 includes/strings-screen.php:125
+#: includes/strings-screen.php:133
+msgid "Text domain"
+msgstr ""
+
+#: includes/strings-screen.php:107
+msgid "Apply filters"
+msgstr ""
+
+#: includes/strings-screen.php:111
+msgid "No strings to translate yet"
+msgstr ""
+
+#: includes/strings-screen.php:111
+msgid "Import a PO catalog or add a string manually. Registered texts will appear here."
+msgstr ""
+
+#: includes/strings-screen.php:113
+msgid "%1$d–%2$d of %3$d strings"
+msgstr ""
+
+#: includes/strings-screen.php:116
+msgid "Translation · %s"
+msgstr ""
+
+#: includes/strings-screen.php:119
+msgid "Translation pages"
+msgstr ""
+
+#: includes/strings-screen.php:122
+msgid "Choose the destination language, text domain and PO file."
+msgstr ""
+
+#: includes/strings-screen.php:125 includes/strings-screen.php:133
+msgid "The text domain used by the theme or plugin."
+msgstr ""
+
+#: includes/strings-screen.php:126
+msgid "PO file"
+msgstr ""
+
+#: includes/strings-screen.php:130
+msgid "Add a string"
+msgstr ""
+
+#: includes/strings-screen.php:130
+msgid "Register the original text, then translate it from the Translations section."
+msgstr ""
+
+#: includes/strings-screen.php:133
+msgid "A stable name to identify this string."
+msgstr ""
+
+#: includes/strings-screen.php:135
+msgid "Context and plurals (optional)"
+msgstr ""
+
+#: includes/strings-screen.php:135
+msgid "Distinguishes identical texts with different meanings."
+msgstr ""
+
+#: includes/strings-screen.php:140
+msgid "To translate pages and posts, use the Translations panel in the WordPress editor."
+msgstr ""
+msgid "Texts"
+msgstr ""
+
+msgid "Languages and settings"
+msgstr ""

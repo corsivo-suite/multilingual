@@ -1,0 +1,155 @@
+Corsivo Multilingual 0.2.0 - audit update, 2026-10-25
+
+Workspace interface update, 2026-10-25:
+Both admin screens now use the same horizontal areas and contextual sidebar as
+Core Editor. Texts preserves its three existing views and the translation table
+uses all available width. The four language settings sections stay in one form;
+navigation uses accessible links, hash deep links and browser history.
+assets/admin-workspace.css is a local copy of the suite foundation stylesheet.
+It is enqueued only on the two registered screens, before their scoped styles.
+No new plugin dependency, option, permission or menu registration is introduced.
+Verification: 24 standalone navigation checks and 16 settings checks pass; the
+two DOM regressions in tests/workspace-navigation.cjs verify mounted values,
+history, invalid-field reveal and the unsaved-change guard. Run the latter with
+node --test and jsdom available through Node's module resolution.
+
+Administration navigation update, 2026-10-25:
+The standalone Translations menu contains Texts and Languages and settings.
+Both screens keep their slugs and manage_options capability. Legacy Settings URLs
+redirect on admin_menu before the access check, preserving filters and pagination.
+Assets use the registered page hooks, including the localized submenu hook.
+Interface strings and the Italian compiled catalog include the new menu labels.
+The standalone tests/admin-navigation.php checks registration, assets, permissions
+and legacy redirects without loading WordPress or connecting to its database.
+Verification: all 20 navigation checks pass on PHP 8.1 and 8.4; the 25 UI audit
+checks and 16 settings checks pass. Authenticated browser checks confirmed both
+screens, Italian menu labels, CSS/JS loading and the legacy translation URL.
+
+Earlier settings interface update, 2026-10-25:
+The language configuration now lives under Settings > Languages, with a compact
+summary/link in General settings. No new top-level administration menu is added.
+Languages, URLs, Content and Advanced are sections of the same Settings API form;
+the existing option/schema and server-side validation are retained. Switching
+sections or URL modes keeps the entered values. Hidden URL fields and configured
+content types not currently shown by the UI survive a normal settings save.
+Language codes are read-only once configured; language presets, collapsible
+language details and contextual URL fields reduce the initial form to essentials.
+CSS and JavaScript are loaded only on settings_page_corsivo-languages. Tool links
+and index-action redirects point to the dedicated screen. Italian PO/MO and Jed
+catalogs cover all current settings labels, script messages, validation errors
+and tool links; plural handling and compiled-catalog import were verified using
+WordPress POMO without loading the site or connecting to its database.
+Verification: PHP 8.1/8.4 syntax checks and the 16 settings regression checks pass;
+settings.js passes node --check. Authenticated browser checks covered Italian
+labels, language presets, tab switching, URL previews, invalid-domain focus,
+returning to directory mode, and the layout at desktop and 390px widths. Browser
+tests did not submit valid settings or persist the temporary language.
+
+String translator interface update, 2026-10-25:
+Translations, catalog import and manual registration use separate views at the
+existing URL. The translator prioritizes original text and editable translations;
+identifiers and catalog-wide removal are in expandable details. An empty catalog
+shows import/add actions instead of an empty table. The import form exposes its
+destination language. Saving retains pagination; edited forms warn before exit.
+Rendering and screen-only assets live in strings-screen.php and assets/strings.*.
+PHP 8.1/8.4 rendering checks (28 assertions) cover plural forms, stale translations,
+empty values, source hashes, escaping and form fields without a database. The 25
+standalone UI audit checks, PHP syntax and JavaScript syntax checks pass. Browser
+checks covered empty, import and registration views, Italian labels, dirty-state
+restoration and mobile sizing. No catalog data was created or submitted.
+
+Corrected verified issues:
+- Atomic compare-and-swap for translation relationships; failed concurrent writes
+  no longer overwrite newer assignments or leave phantom cache entries.
+- WPML groups are revalidated under transaction locks; rollback journal read
+  errors remain resumable instead of marking incomplete work finished.
+- Translation drafts preserve source passwords. AI workers reload jobs after
+  locking, recover contention, reject stale workers and preserve localized block
+  references. Content, translated metadata and completed job state commit together;
+  failed metadata/job writes roll back. Expiration clears stale editor job IDs.
+- AI now requires InnoDB for options as well as posts, postmeta and relationships.
+  Non-positional printf placeholders cannot reorder; AI cannot inject new tokens.
+- PO catalogs are fully validated before writes, including plural rules, UTF-8,
+  markup and placeholders. Term editing checks individual term capabilities.
+- Menu localization runs before core active-state calculation; privacy links use
+  public translated pages with an original-page fallback. Shared home/posts pages
+  remain shared when page translation is disabled.
+- URLs preserve permalink front/root and expose separate custom archive bases.
+  Directory settings recheck all prefixes against content, CPTs, taxonomies and
+  reserved routes. Domain/query modes allow ordinary slugs matching language codes.
+- WooCommerce rejects independent variations under translated products and keeps
+  translation sales counts/catalog lookup synchronized with canonical products.
+
+Audit verification: 148 standalone assertions passed on PHP 8.1 and PHP 8.4:
+settings 16; routes 31; storage 15; UI 25; WooCommerce 11; AI jobs 50.
+All PHP files pass syntax checks on both versions; both JavaScript assets pass
+Node syntax checks. New interface messages are included in the POT catalog.
+Database-dependent regression suites were extended, but could not be executed:
+the execution sandbox blocked the isolated runtime's local MySQL socket. No
+main-site database/configuration changes or external AI requests were made.
+The earlier 751 integration assertions below are historical, not a claim that
+the updated plugin has passed the full integration suite again.
+
+Outstanding release checks: run the guarded MySQL/HTTP/WooCommerce suites and
+real-browser editing checks described below. Standalone tests use in-memory
+persistence and selected core parsers; they do not establish MySQL lock behavior,
+multi-worker performance or third-party extension compatibility. WooCommerce
+cross-domain session/cart handoff remains unsupported. PO prevalidation prevents
+partial imports from invalid input, but does not make an otherwise valid catalog
+transactional against subsequent SQL failures.
+
+Previous implementation status, 2026-10-18
+
+Implemented and verified in an isolated WordPress 7.1.3 runtime:
+native Gutenberg/Classic translation drafts and linkage; native General settings;
+directory/query/domain URLs and translated bases; equal slugs; relationship and
+query-cache invalidation; AI Client/Connectors adapter with transactional draft
+jobs; registered strings and PO import; hreflang/core sitemaps/switcher; locale,
+terms, menus, FSE templates and shared media metadata; WPML relationship import
+with journal/rollback; WooCommerce simple/variable commercial-source adapter;
+non-destructive lifecycle, activation recovery and ZIP packaging.
+
+Final query decision: relationship table plus native WordPress count. The private
+taxonomy projection and separate count are opt-in experiments. No projection is
+registered, built or synchronized during ordinary operation. All-InnoDB results
+reversed the earlier MyISAM result; no automatic engine detection or per-request
+benchmarking was introduced.
+
+Verification: 751 automated assertions across 12 suites. Baseline 200; settings
+121; native editor 45; editor extensions 27; AI 49; strings 34; migration 40;
+URLs 38; lifecycle 21; index 71; WooCommerce 87; frontend FSE/navigation 18.
+PHP 8.1 and 8.4 syntax and JavaScript syntax checks are included in final release
+validation. WooCommerce fixture version 11.0.1. Native plugin deactivate/activate
+completed successfully. WooCommerce is inactive in the retained test runtime.
+
+Benchmark: 10,000 posts, two languages, seven iterations per case. All compared
+tables are InnoDB. First EN archive: default 15.542 ms versus optional taxonomy
+31.030 ms; first IT: 19.454 versus 30.931 ms. Last EN: 16.172 versus 29.768 ms.
+Every warm query executes zero SQL. Default language reassignment: 6 SQL queries
+versus 29 with projection maintenance. Measurements cover WP_Query only, not
+HTTP response time or WPML. Raw reports retain SQL, EXPLAIN, p95 and engine data.
+
+Runtime and reports:
+C:/wamp64/www/wp/output/corsivo-multilingual-phase1-runtime/
+verification-summary.json, verification-modules.json, verification-*.txt,
+verification.json, benchmark-index-10000.json, editor-translation.png.
+The mixed-engine report is retained separately and must not be compared as if
+it used the same storage configuration.
+
+Limits for the next release gate:
+AI uses deterministic test responses; no external provider call or translation
+quality benchmark. Concurrency guards are tested through locks/conflict changes,
+not a multi-worker load test. The file cache is a fixture, not Redis/Memcached.
+Native editor create/open/edit/save was exercised in Gutenberg code view; its
+visual canvas iframe was not verified in the embedded browser. Real-browser
+visual editing remains a release check.
+WPML import covers ordinary post/term relationships, excluding products,
+media/menu metadata and string catalogs. WooCommerce supports simple/variable
+products; localized attributes, subscriptions, payments and transactional emails
+are not certified. SEO adapters are scoped hooks/metadata policies, not full
+third-party-plugin certification. Network activation is rejected. No public
+release, deployment or main-site database/configuration change was performed.
+
+Reproduction and API details are in readme.txt. Tests and benchmarks must run
+sequentially only inside the guarded disposable runtime. Source tests and this
+status file are excluded from the installable package.
