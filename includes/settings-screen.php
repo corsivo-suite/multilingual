@@ -116,10 +116,11 @@ function render_language_settings_page(): void {
 	}
 	?>
 	<div class="wrap cm-settings corsivo-admin-workspace" id="corsivo-languages">
-		<?php settings_errors(); ?>
 		<form class="cm-settings-form" id="cm-settings-form" method="post" action="options.php" data-home="<?php echo esc_url( get_option( 'home' ) ); ?>">
 			<?php settings_fields( 'corsivo_multilingual' ); ?>
 			<header class="cm-heading"><div><h1><?php esc_html_e( 'Languages', 'corsivo-multilingual' ); ?></h1><p class="description"><?php esc_html_e( 'Manage the languages and translations of your site.', 'corsivo-multilingual' ); ?></p></div><div class="cm-save-actions"><span id="cm-save-state" role="status" aria-live="polite"></span><button type="submit" class="button button-primary"><?php esc_html_e( 'Save changes', 'corsivo-multilingual' ); ?></button></div></header>
+			<hr class="wp-header-end">
+			<?php settings_errors(); ?>
 			<?php render_admin_workspace_navigation( 'languages' ); ?>
 			<div class="corsivo-admin-workspace__layout">
 				<nav class="cm-nav corsivo-admin-workspace__sidebar" aria-label="<?php esc_attr_e( 'Language settings', 'corsivo-multilingual' ); ?>">

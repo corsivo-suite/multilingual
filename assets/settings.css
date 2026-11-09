@@ -322,6 +322,11 @@
 	margin-top: 16px;
 }
 
+.cm-settings .cm-add-language .dashicons {
+	flex-shrink: 0;
+	line-height: 1;
+}
+
 .cm-settings .cm-radio-options {
 	display: flex;
 	flex-direction: column;
@@ -331,7 +336,7 @@
 
 .cm-settings .cm-radio-option {
 	display: grid;
-	grid-template-columns: 16px minmax(0, 1fr) minmax(0, 200px);
+	grid-template-columns: max-content minmax(0, 1fr) minmax(0, 200px);
 	align-items: flex-start;
 	gap: 12px;
 	margin: 0;
@@ -618,7 +623,7 @@
 	}
 
 	.cm-settings .cm-radio-option {
-		grid-template-columns: 16px minmax(0, 1fr);
+		grid-template-columns: max-content minmax(0, 1fr);
 		padding: 16px 12px;
 	}
 
