@@ -12,7 +12,7 @@ Native WordPress translations, language-aware URLs and optional AI assistance.
 
 == Description ==
 
-Development release 0.2.0. Translations are ordinary WordPress posts and terms
+Development release 0.2.1. Translations are ordinary WordPress posts and terms
 with stable IDs. Create a translation from the source editor, then edit the new
 draft in the same native Gutenberg or Classic editor. No separate translation
 editor is needed for posts and terms.
@@ -246,7 +246,8 @@ WordPress, MySQL, HTTP and WooCommerce integration suites.
 
 == Changelog ==
 
-= Unreleased =
+= 0.2.1 =
+* Point Update URI to the Corsivo channel, so updates arrive through Corsivo Updater.
 * Add a dedicated Settings > Languages screen with four sections, language presets,
   URL previews, scoped assets and Italian translations; retain existing settings.
 * Protect relationship updates and WPML imports against concurrent changes.
