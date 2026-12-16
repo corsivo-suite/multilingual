@@ -1,0 +1,80 @@
+#wpadminbar #wp-admin-bar-corsivo-language > .ab-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#wpadminbar #wp-admin-bar-corsivo-language.menupop > .ab-item {
+    cursor: pointer;
+}
+
+#wpadminbar #wp-admin-bar-corsivo-language .ab-icon {
+    margin: 0;
+    padding: 0;
+    height: auto;
+}
+
+#wpadminbar #wp-admin-bar-corsivo-language .ab-icon::before {
+    content: "\f326";
+    font-size: 17px;
+    line-height: 1;
+    top: 3px;
+}
+
+#wpadminbar #wp-admin-bar-corsivo-language.menupop > .ab-item::after {
+    content: "\f140";
+    content: "\f140" / "";
+    font: 16px/1 dashicons;
+}
+
+#wpadminbar #wp-admin-bar-corsivo-language .cm-language-code {
+    display: none;
+}
+
+#wpadminbar #wp-admin-bar-corsivo-language .ab-submenu .ab-empty-item {
+    font-weight: 600;
+    color: #fff;
+}
+
+@media screen and (max-width: 782px) {
+    #wpadminbar #wp-admin-bar-corsivo-language {
+        display: block;
+    }
+
+    #wpadminbar #wp-admin-bar-corsivo-language .cm-language-name {
+        display: inline-block;
+        max-width: min(112px, 23vw);
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    #wpadminbar #wp-admin-bar-corsivo-language > .ab-item {
+        width: auto;
+        padding-inline: 5px;
+    }
+
+    #wpadminbar #wp-admin-bar-corsivo-language .ab-icon {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    #wpadminbar #wp-admin-bar-corsivo-language .cm-language-name {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        clip-path: inset(50%);
+    }
+
+    #wpadminbar #wp-admin-bar-corsivo-language .cm-language-code {
+        display: block;
+        font-weight: 600;
+    }
+}
+
+@media screen and (max-width: 355px) {
+    #wpadminbar #wp-admin-bar-corsivo-language.menupop > .ab-item::after {
+        display: none;
+    }
+}

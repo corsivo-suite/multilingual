@@ -1,0 +1,28 @@
+#edittag [id^="cm-term-"] {
+    scroll-margin-top: 70px;
+}
+
+#edittag p[id^="cm-term-"]:target {
+    outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+    outline-offset: 4px;
+}
+
+#edittag .form-field:has(#cm-term-results, [name="corsivo_term_language"], [name="corsivo_term_unlink"]) summary {
+    color: var(--wp-admin-theme-color, #2271b1);
+    cursor: pointer;
+    margin: 8px 0;
+}
+
+#edittag #cm-term-results {
+    max-width: 100%;
+}
+
+#edittag #cm-term-results[hidden] {
+    display: none;
+}
+
+@media screen and (min-width: 783px) {
+    .edit-tags-php .fixed:has(.column-cm_translations) .column-slug {
+        width: 15%;
+    }
+}

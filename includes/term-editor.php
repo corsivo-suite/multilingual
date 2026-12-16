@@ -14,6 +14,9 @@ function register_term_editor_hooks(): void
 
 function initialize_term_editor(): void
 {
+    if (count(get_languages()) < 2) {
+        return;
+    }
     foreach (get_settings()['taxonomies'] as $taxonomy) {
         add_action($taxonomy . '_add_form_fields', __NAMESPACE__ . '\render_add_term_language');
         add_action($taxonomy . '_edit_form_fields', __NAMESPACE__ . '\render_edit_term_translations', 10, 2);
@@ -34,47 +37,65 @@ function valid_term_editor_submission(string $taxonomy): bool
         && wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['_corsivo_term_nonce'])), 'corsivo_term_editor_' . $taxonomy);
 }
 
-function render_term_language_select(string $language): void
-{
-    echo '<select id="corsivo-term-language" name="corsivo_term_language">';
-    foreach (get_languages() as $code => $configuration) {
-        echo '<option value="' . esc_attr($code) . '"' . selected($language, $code, false) . '>' . esc_html($configuration['name']) . '</option>';
-    }
-    echo '</select>';
-}
-
 function render_add_term_language(string $taxonomy): void
 {
-    wp_nonce_field('corsivo_term_editor_' . $taxonomy, '_corsivo_term_nonce');
-    echo '<div class="form-field"><label for="corsivo-term-language">' . esc_html__('Language', 'corsivo-multilingual') . '</label>';
-    render_term_language_select(current_language());
-    echo '</div>';
+    $language = admin_new_language();
+    wp_nonce_field('corsivo_term_editor_' . $taxonomy, '_corsivo_term_nonce', false);
+    echo '<input type="hidden" name="corsivo_language" value="' . esc_attr(admin_content_language()) . '">';
+    echo '<input type="hidden" name="corsivo_term_language" value="' . esc_attr($language) . '">';
+    echo '<div class="form-field">' . esc_html__('Content language', 'corsivo-multilingual') . ' <strong>' . esc_html(admin_language_name($language)) . '</strong>';
+    echo '<p>' . esc_html__('Select a language above the list to create a term in that language.', 'corsivo-multilingual') . '</p></div>';
 }
 
 function render_edit_term_translations(\WP_Term $term, string $taxonomy): void
 {
     $language = object_language('term', $term->term_id);
     $translations = get_translations('term', $term->term_id);
-    echo '<tr class="form-field"><th scope="row"><label for="corsivo-term-language">' . esc_html__('Language', 'corsivo-multilingual') . '</label></th><td>';
-    wp_nonce_field('corsivo_term_editor_' . $taxonomy, '_corsivo_term_nonce');
-    render_term_language_select($language);
+    $available = array_diff_key(get_languages(), $translations);
+    echo '<tr class="form-field"><th scope="row">' . esc_html__('Content language', 'corsivo-multilingual') . '</th><td>';
+    echo '<button type="submit" hidden>' . esc_html__('Update') . '</button>';
+    wp_nonce_field('corsivo_term_editor_' . $taxonomy, '_corsivo_term_nonce', false);
+    echo '<input type="hidden" name="corsivo_term_language" value="' . esc_attr($language) . '">';
+    echo '<strong>' . esc_html(strtoupper($language) . ' · ' . admin_language_name($language)) . '</strong>';
+    if ($available) {
+        echo '<details><summary>' . esc_html__('Correct the language of this term', 'corsivo-multilingual') . '</summary>';
+        echo '<p>' . esc_html__('This changes the language and URL of this term without creating a translation.', 'corsivo-multilingual') . '</p>';
+        echo '<label>' . esc_html__('New language', 'corsivo-multilingual') . ' <select name="corsivo_correct_term_language">';
+        foreach ($available as $code => $configuration) {
+            echo '<option value="' . esc_attr($code) . '">' . esc_html($configuration['name']) . '</option>';
+        }
+        echo '</select></label> <button type="submit" class="button" name="corsivo_confirm_term_language" value="1">' . esc_html__('Save and change language', 'corsivo-multilingual') . '</button></details>';
+    }
     echo '</td></tr><tr class="form-field"><th scope="row">' . esc_html__('Translations', 'corsivo-multilingual') . '</th><td>';
     foreach (get_languages() as $code => $configuration) {
         if ($code === $language) {
             continue;
         }
-        echo '<p><strong>' . esc_html($configuration['name']) . '</strong> ';
+        echo '<p id="cm-term-' . esc_attr($code) . '"><strong>' . esc_html($configuration['name']) . '</strong> ';
         if (!empty($translations[$code])) {
-            echo '<a href="' . esc_url(get_edit_term_link($translations[$code], $taxonomy)) . '">' . esc_html__('Edit', 'corsivo-multilingual') . '</a>';
+            $url = get_edit_term_link($translations[$code], $taxonomy, get_current_screen()->post_type);
+            if ($url) {
+                echo '<a href="' . esc_url($url) . '">' . esc_html__('Edit', 'corsivo-multilingual') . ' · ' . esc_html(get_term_field('name', $translations[$code], $taxonomy)) . '</a>';
+            } else {
+                echo esc_html__('Translation unavailable for your account.', 'corsivo-multilingual');
+            }
+        } elseif (current_user_can(get_taxonomy($taxonomy)->cap->manage_terms)) {
+            echo '<button type="submit" class="button" name="corsivo_term_create" value="' . esc_attr($code) . '">' . esc_html__('Save and create translation', 'corsivo-multilingual') . '</button>';
         } else {
-            echo '<button class="button" name="corsivo_term_create" value="' . esc_attr($code) . '">' . esc_html__('Create translation', 'corsivo-multilingual') . '</button>';
+            echo esc_html__('Translation unavailable for your account.', 'corsivo-multilingual');
         }
         echo '</p>';
     }
     if (count($translations) > 1) {
-        echo '<p><button class="button" name="corsivo_term_unlink" value="1">' . esc_html__('Unlink this term', 'corsivo-multilingual') . '</button></p>';
+        echo '<details><summary>' . esc_html__('Unlink this term', 'corsivo-multilingual') . '</summary><p><button type="submit" class="button" name="corsivo_term_unlink" value="1">' . esc_html__('Save and unlink', 'corsivo-multilingual') . '</button></p></details>';
     } else {
-        echo '<p><label for="corsivo-term-link">' . esc_html__('Translation group: existing term ID', 'corsivo-multilingual') . '</label> <input type="number" min="1" id="corsivo-term-link" name="corsivo_term_link" value=""></p>';
+        echo '<details><summary>' . esc_html__('Link an existing term', 'corsivo-multilingual') . '</summary>';
+        echo '<noscript><label>' . esc_html__('Translation group: existing term ID', 'corsivo-multilingual') . ' <input type="number" min="1" name="corsivo_term_link"></label></noscript>';
+        echo '<div class="hide-if-no-js"><p><label for="cm-term-search">' . esc_html__('Search by name or slug', 'corsivo-multilingual') . '</label>';
+        echo '<input type="search" autocomplete="off" id="cm-term-search" data-nonce="' . esc_attr(wp_create_nonce('corsivo_find_terms_' . $term->term_id)) . '"></p>';
+        echo '<p role="status" id="cm-term-status" data-empty="' . esc_attr__('No matching terms.', 'corsivo-multilingual') . '" data-error="' . esc_attr__('Search failed. Try again.', 'corsivo-multilingual') . '"></p>';
+        echo '<select id="cm-term-results" name="corsivo_selected_term" aria-label="' . esc_attr__('Matching terms', 'corsivo-multilingual') . '" hidden disabled></select> ';
+        echo '<button type="submit" class="button" name="corsivo_confirm_term_link" value="1" disabled>' . esc_html__('Save and link', 'corsivo-multilingual') . '</button></div></details>';
     }
     echo '</td></tr>';
 }
@@ -157,11 +178,17 @@ function save_term_translation_editor_fields(int $term_id, string $taxonomy): vo
         return;
     }
     $language = sanitize_text_field(wp_unslash($_POST['corsivo_term_language']));
+    if (($_POST['action'] ?? '') === 'editedtag') {
+        $language = object_language('term', $term_id);
+        if (!empty($_POST['corsivo_confirm_term_language']) && is_string($_POST['corsivo_correct_term_language'] ?? null)) {
+            $language = sanitize_text_field(wp_unslash($_POST['corsivo_correct_term_language']));
+        }
+    }
     $group = null;
-    if (!empty($_POST['corsivo_term_link'])) {
-        $source_id = absint($_POST['corsivo_term_link']);
+    $source_id = absint(!empty($_POST['corsivo_confirm_term_link']) ? ($_POST['corsivo_selected_term'] ?? 0) : ($_POST['corsivo_term_link'] ?? 0));
+    if ($source_id) {
         $source = get_term($source_id);
-        if (!$source instanceof \WP_Term || $source->taxonomy !== $taxonomy || !current_user_can('edit_term', $source_id) || count(get_translations('term', $term_id)) > 1) {
+        if ($source_id === $term_id || !$source instanceof \WP_Term || $source->taxonomy !== $taxonomy || !current_user_can('edit_term', $source_id) || count(get_translations('term', $term_id)) > 1) {
             save_translation_editor_notice(__('Choose a term in the same taxonomy and unlink the current term before changing groups.', 'corsivo-multilingual'));
             return;
         }
@@ -186,7 +213,10 @@ function save_term_translation_editor_fields(int $term_id, string $taxonomy): vo
         }
         $result = create_term_translation($term_id, sanitize_text_field(wp_unslash($_POST['corsivo_term_create'])));
         if (!is_wp_error($result)) {
-            $GLOBALS['corsivo_term_editor_redirect'] = get_edit_term_link($result, $taxonomy);
+            $url = get_edit_term_link($result, $taxonomy);
+            if ($url) {
+                $GLOBALS['corsivo_term_editor_redirect'] = $url;
+            }
         }
     } else {
         return;
@@ -198,5 +228,12 @@ function save_term_translation_editor_fields(int $term_id, string $taxonomy): vo
 
 function redirect_term_translation_editor(string $location): string
 {
-    return $GLOBALS['corsivo_term_editor_redirect'] ?? $location;
+    if (isset($GLOBALS['corsivo_term_editor_redirect'])) {
+        return $GLOBALS['corsivo_term_editor_redirect'];
+    }
+    if (count(get_languages()) > 1 && valid_term_editor_submission(sanitize_key($_POST['taxonomy'] ?? ''))
+        && ($_POST['action'] ?? '') === 'editedtag' && !empty($_POST['tag_ID'])) {
+        return admin_content_url($location, object_language('term', absint($_POST['tag_ID'])));
+    }
+    return $location;
 }

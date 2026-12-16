@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Corsivo Multilingual
  * Description: Native WordPress translations with language-aware queries and URLs.
- * Version: 0.2.1
+ * Version: 0.3.0
  * Author: Salvatore Corsi
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -16,7 +16,7 @@ namespace Corsivo\Multilingual;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '0.2.1';
+const VERSION = '0.3.0';
 const SETTINGS_OPTION = 'corsivo_multilingual_settings';
 
 require_once __DIR__ . '/includes/languages.php';
@@ -33,6 +33,10 @@ require_once __DIR__ . '/includes/routing.php';
 require_once __DIR__ . '/includes/metadata.php';
 require_once __DIR__ . '/includes/translations.php';
 require_once __DIR__ . '/includes/editor.php';
+require_once __DIR__ . '/includes/admin-context.php';
+require_once __DIR__ . '/includes/admin-post-list.php';
+require_once __DIR__ . '/includes/admin-terms.php';
+require_once __DIR__ . '/includes/integrations/teca.php';
 require_once __DIR__ . '/includes/translation-content.php';
 require_once __DIR__ . '/includes/ai.php';
 require_once __DIR__ . '/includes/translation-jobs.php';
@@ -57,6 +61,10 @@ register_count_hooks();
 register_term_hooks();
 register_routing_hooks();
 register_editor_hooks();
+register_admin_context_hooks();
+register_admin_post_list_hooks();
+register_admin_term_hooks();
+register_teca_admin_hooks();
 register_translation_job_hooks();
 register_switcher_hooks();
 register_seo_hooks();

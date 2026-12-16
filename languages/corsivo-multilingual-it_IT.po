@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Corsivo Multilingual 0.2.0\n"
+"Project-Id-Version: Corsivo Multilingual 0.3.0\n"
 "Language: it_IT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -31,9 +31,6 @@ msgstr "Archivi autore"
 
 msgid "Automatic translation is optional. You can always translate content manually."
 msgstr "La traduzione automatica è facoltativa. Puoi sempre tradurre i contenuti manualmente."
-
-msgid "Changes saved."
-msgstr "Modifiche salvate."
 
 msgid "Choose a URL format and an unused language parameter."
 msgstr "Scegli un formato URL e un parametro della lingua non già utilizzato."
@@ -224,26 +221,14 @@ msgstr "Rinomina il contenuto che usa questo prefisso prima di attivare la lingu
 msgid "Save changes"
 msgstr "Salva modifiche"
 
-msgid "Saving."
-msgstr "Salvataggio…"
-
 msgid "Saving…"
 msgstr "Salvataggio…"
 
 msgid "Search"
 msgstr "Ricerca"
 
-msgid "Select a language before saving."
-msgstr "Seleziona una lingua prima di salvare."
-
-msgid "Select a language."
-msgstr "Seleziona una lingua."
-
 msgid "Select a language…"
 msgstr "Seleziona una lingua…"
-
-msgid "Selected content has a separate version for each language. Everything else stays shared."
-msgstr "I contenuti selezionati hanno una versione distinta per ogni lingua. Gli altri restano condivisi."
 
 msgid "Settings"
 msgstr "Impostazioni"
@@ -347,58 +332,58 @@ msgstr[0] "%d lingua configurata."
 msgstr[1] "%d lingue configurate."
 
 #: includes/strings-screen.php:9 includes/strings-screen.php:86
-#: includes/strings.php:472 includes/strings.php:472
+#: includes/strings.php:473
 msgid "String translations"
 msgstr "Traduzioni delle stringhe"
 
-#: includes/strings-screen.php:24
+#: includes/strings-screen.php:25
 msgid "Translation language"
 msgstr "Lingua di traduzione"
 
-#: includes/strings-screen.php:39 includes/strings-screen.php:116
-#: includes/strings-screen.php:134
+#: includes/strings-screen.php:40 includes/strings-screen.php:118
+#: includes/strings-screen.php:136
 msgid "Original text"
 msgstr "Testo originale"
 
-#: includes/strings-screen.php:41
+#: includes/strings-screen.php:42
 msgid "Context:"
 msgstr "Contesto:"
 
-#: includes/strings-screen.php:42
+#: includes/strings-screen.php:43
 msgid "Plural"
 msgstr "Plurale"
 
-#: includes/strings-screen.php:43
+#: includes/strings-screen.php:44
 msgid "String details"
 msgstr "Dettagli della stringa"
 
-#: includes/strings-screen.php:44 includes/strings-screen.php:133
+#: includes/strings-screen.php:45 includes/strings-screen.php:135
 msgid "Identifier"
 msgstr "Identificatore"
 
-#: includes/strings-screen.php:45
+#: includes/strings-screen.php:46
 msgid "Remove this string in all languages when saving"
 msgstr "Rimuovi questa stringa in tutte le lingue al salvataggio"
 
-#: includes/strings-screen.php:48 includes/strings-screen.php:52
+#: includes/strings-screen.php:49 includes/strings-screen.php:53
 msgid "Translation"
 msgstr "Traduzione"
 
-#: includes/strings-screen.php:50
+#: includes/strings-screen.php:51
 msgid "Source changed. Review this translation."
 msgstr "Il testo originale è cambiato. Controlla questa traduzione."
 
-#: includes/strings-screen.php:52
+#: includes/strings-screen.php:53
 msgid "Form %d"
 msgstr "Forma %d"
 
-#: includes/strings-screen.php:74 includes/strings-screen.php:111
-#: includes/strings-screen.php:127
+#: includes/strings-screen.php:75 includes/strings-screen.php:113
+#: includes/strings-screen.php:129
 msgid "Import catalog"
 msgstr "Importa catalogo"
 
-#: includes/strings-screen.php:74 includes/strings-screen.php:111
-#: includes/strings-screen.php:136
+#: includes/strings-screen.php:75 includes/strings-screen.php:113
+#: includes/strings-screen.php:138
 msgid "Add string"
 msgstr "Aggiungi stringa"
 
@@ -410,92 +395,92 @@ msgstr "Traduci i testi dell’interfaccia registrati da temi e plugin."
 msgid "Catalog updated."
 msgstr "Catalogo aggiornato."
 
-#: includes/strings-screen.php:92
+#: includes/strings-screen.php:94
 msgid "String translation tools"
 msgstr "Strumenti per la traduzione delle stringhe"
 
-#: includes/strings-screen.php:106 includes/strings-screen.php:125
-#: includes/strings-screen.php:133
+#: includes/strings-screen.php:108 includes/strings-screen.php:127
+#: includes/strings-screen.php:135
 msgid "Text domain"
 msgstr "Dominio di testo"
 
-#: includes/strings-screen.php:107
+#: includes/strings-screen.php:109
 msgid "Apply filters"
 msgstr "Applica filtri"
 
-#: includes/strings-screen.php:111
+#: includes/strings-screen.php:113
 msgid "No strings to translate yet"
 msgstr "Nessuna stringa da tradurre"
 
-#: includes/strings-screen.php:111
+#: includes/strings-screen.php:113
 msgid "Import a PO catalog or add a string manually. Registered texts will appear here."
 msgstr "Importa un catalogo PO oppure aggiungi una stringa manualmente. I testi registrati compariranno qui."
 
-#: includes/strings-screen.php:113
+#: includes/strings-screen.php:115
 msgid "%1$d–%2$d of %3$d strings"
 msgstr "%1$d–%2$d di %3$d stringhe"
 
-#: includes/strings-screen.php:116
+#: includes/strings-screen.php:118
 msgid "Translation · %s"
 msgstr "Traduzione · %s"
 
-#: includes/strings-screen.php:117
+#: includes/strings-screen.php:119
 msgid "Save translations"
 msgstr "Salva traduzioni"
 
-#: includes/strings-screen.php:119
+#: includes/strings-screen.php:121
 msgid "Translation pages"
 msgstr "Pagine delle traduzioni"
 
-#: includes/strings-screen.php:122
+#: includes/strings-screen.php:124
 msgid "Import PO catalog"
 msgstr "Importa catalogo PO"
 
-#: includes/strings-screen.php:122
+#: includes/strings-screen.php:124
 msgid "Choose the destination language, text domain and PO file."
 msgstr "Scegli la lingua di destinazione, il dominio di testo e il file PO."
 
-#: includes/strings-screen.php:125 includes/strings-screen.php:133
+#: includes/strings-screen.php:127 includes/strings-screen.php:135
 msgid "The text domain used by the theme or plugin."
 msgstr "Il dominio di testo usato dal tema o dal plugin."
 
-#: includes/strings-screen.php:126
+#: includes/strings-screen.php:128
 msgid "PO file"
 msgstr "File PO"
 
-#: includes/strings-screen.php:126
+#: includes/strings-screen.php:128
 msgid "Imports up to 2,000 strings and their plural rules. Fuzzy translations remain untranslated."
 msgstr "Importa fino a 2.000 stringhe e le relative regole dei plurali. Le traduzioni contrassegnate come fuzzy restano da tradurre."
 
-#: includes/strings-screen.php:130
+#: includes/strings-screen.php:132
 msgid "Add a string"
 msgstr "Aggiungi una stringa"
 
-#: includes/strings-screen.php:130
+#: includes/strings-screen.php:132
 msgid "Register the original text, then translate it from the Translations section."
 msgstr "Registra il testo originale, poi traducilo dalla sezione Traduzioni."
 
-#: includes/strings-screen.php:133
+#: includes/strings-screen.php:135
 msgid "A stable name to identify this string."
 msgstr "Un nome stabile per identificare questa stringa."
 
-#: includes/strings-screen.php:135
+#: includes/strings-screen.php:137
 msgid "Context and plurals (optional)"
 msgstr "Contesto e plurali (facoltativi)"
 
-#: includes/strings-screen.php:135
+#: includes/strings-screen.php:137
 msgid "Context"
 msgstr "Contesto"
 
-#: includes/strings-screen.php:135
+#: includes/strings-screen.php:137
 msgid "Distinguishes identical texts with different meanings."
 msgstr "Distingue testi identici con significati diversi."
 
-#: includes/strings-screen.php:135
+#: includes/strings-screen.php:137
 msgid "Plural source, if needed"
 msgstr "Testo originale al plurale, se necessario"
 
-#: includes/strings-screen.php:140
+#: includes/strings-screen.php:143
 msgid "To translate pages and posts, use the Translations panel in the WordPress editor."
 msgstr "Per tradurre pagine e articoli, usa il pannello Traduzioni nell’editor WordPress."
 
@@ -508,7 +493,7 @@ msgid "The string registration is not valid."
 msgstr "La registrazione della stringa non è valida."
 
 #: includes/strings.php:99 includes/strings.php:348 includes/strings.php:377
-#: includes/strings.php:396 includes/strings.php:485
+#: includes/strings.php:396 includes/strings.php:486
 msgid "You cannot manage translation strings."
 msgstr "Non hai i permessi per gestire le stringhe da tradurre."
 
@@ -532,7 +517,7 @@ msgstr "Inserisci tutte le forme plurali previste per questa lingua."
 msgid "The translated string is not valid."
 msgstr "La stringa tradotta non è valida."
 
-#: includes/strings.php:351
+#: includes/ai.php:43 includes/strings.php:351
 msgid "The translation language is not configured."
 msgstr "La lingua di traduzione non è configurata."
 
@@ -560,11 +545,766 @@ msgstr "Il catalogo PO non è valido oppure contiene più di 2.000 stringhe."
 msgid "The catalog plural rule is not valid."
 msgstr "La regola dei plurali del catalogo non è valida."
 
-#: includes/strings.php:495
+#: includes/strings.php:496
 msgid "Choose a PO file to import."
 msgstr "Scegli un file PO da importare."
+
 msgid "Texts"
 msgstr "Testi"
 
 msgid "Languages and settings"
 msgstr "Lingue e impostazioni"
+
+#: includes/admin-context.php:23
+msgid "All languages"
+msgstr "Tutte le lingue"
+
+#: includes/admin-context.php:252 includes/editor.php:318
+#: includes/term-editor.php:46 includes/term-editor.php:55 assets/editor.js:330
+msgid "Content language"
+msgstr "Lingua dei contenuti"
+
+#: includes/admin-context.php:266 includes/admin-context.php:361
+msgid "Create draft · %s"
+msgstr "Crea bozza · %s"
+
+#: includes/admin-context.php:268
+msgid "List · %s"
+msgstr "Elenco · %s"
+
+#: includes/admin-context.php:360
+msgid "Create a linked draft using the saved content. The original will stay unchanged."
+msgstr "La bozza sarà collegata all’originale e conterrà una copia dell’ultimo salvataggio. L’originale rimarrà invariato."
+
+#: includes/admin-context.php:373 includes/relationships.php:195
+#: includes/translations.php:88
+msgid "The requested language is not configured."
+msgstr "La lingua richiesta non è configurata."
+
+#: includes/admin-post-list.php:37
+msgid "Empty Trash affects every language. Open All languages to continue."
+msgstr "Svuotando il cestino eliminerai i contenuti in tutte le lingue. Seleziona «Tutte le lingue» per continuare."
+
+#: includes/admin-post-list.php:52
+msgid "A selected item belongs to a different language. Reload the list and try again."
+msgstr "Un elemento selezionato è in un’altra lingua. Ricarica l’elenco e riprova."
+
+#: includes/admin-post-list.php:223
+msgid "Empty Trash is available under All languages."
+msgstr "Per svuotare il cestino seleziona «Tutte le lingue»."
+
+#: includes/admin-post-list.php:320
+msgid "Unavailable"
+msgstr "Non disponibile"
+
+#: includes/admin-post-list.php:329 includes/admin-terms.php:132
+msgid "Create"
+msgstr "Crea"
+
+#: includes/admin-post-list.php:330
+msgid "Create %1$s translation of “%2$s”"
+msgstr "Crea la traduzione di «%2$s» in %1$s"
+
+#: includes/admin-post-list.php:336
+msgid "In Trash"
+msgstr "Nel cestino"
+
+#: includes/admin-post-list.php:337
+msgid "Find %1$s translation of “%2$s” in Trash"
+msgstr "Cerca nel cestino la traduzione di «%2$s» in %1$s"
+
+#: includes/admin-post-list.php:350
+msgid "Edit %1$s translation of “%2$s” (%3$s)"
+msgstr "Modifica la traduzione di «%2$s» in %1$s (%3$s)"
+
+#: includes/admin-terms.php:269 includes/editor.php:25 includes/editor.php:166
+msgid "You cannot edit this post."
+msgstr "Non hai i permessi per modificare questo contenuto."
+
+#: includes/ai.php:10 includes/translation-jobs.php:183
+msgid "Configure an AI provider in WordPress Connectors to enable translation."
+msgstr "Configura un fornitore AI nei Connettori di WordPress per attivare la traduzione."
+
+#: includes/ai.php:61
+msgid "The AI provider could not complete the translation."
+msgstr "Il fornitore AI non ha potuto completare la traduzione."
+
+#: includes/editor.php:22
+msgid "The post is not available for translation."
+msgstr "Questo contenuto non è disponibile per la traduzione."
+
+#: includes/editor.php:173 includes/editor.php:183
+msgid "You cannot edit the selected translation."
+msgstr "Non hai i permessi per modificare la traduzione selezionata."
+
+#: includes/editor.php:179
+msgid "You cannot create this type of content."
+msgstr "Non hai i permessi per creare questo tipo di contenuto."
+
+#: includes/editor.php:186
+msgid "Restore the translation from the trash first."
+msgstr "Ripristina prima la traduzione dal cestino."
+
+#: includes/editor.php:189 includes/editor.php:198
+msgid "Configure an AI provider before requesting a translation."
+msgstr "Configura un fornitore AI prima di richiedere una traduzione."
+
+#: includes/editor.php:195
+msgid "You cannot use the selected source post."
+msgstr "Non puoi usare il contenuto originale selezionato."
+
+#: includes/editor.php:216
+msgid "The source post is no longer available."
+msgstr "Il contenuto originale non è più disponibile."
+
+#: includes/editor.php:222
+msgid "The translation action is invalid."
+msgstr "L’operazione richiesta per la traduzione non è valida."
+
+#: includes/editor.php:385 assets/editor.js:264
+msgid "Correct the language of this post"
+msgstr "Correggi la lingua del contenuto"
+
+#: includes/editor.php:386 assets/editor.js:265
+msgid "This changes the language and URL of this post without creating a translation."
+msgstr "Cambieranno la lingua e l’URL del contenuto. Non verrà creata una traduzione."
+
+#: includes/editor.php:394 includes/term-editor.php:67
+msgid "Save and change language"
+msgstr "Salva e cambia lingua"
+
+#: includes/editor.php:341 assets/editor.js:233
+msgid "The source changed since this translation was created or reviewed."
+msgstr "L’originale è cambiato dopo la creazione o l’ultima revisione della traduzione."
+
+#: includes/editor.php:344 assets/editor.js:235
+msgid "Mark as reviewed"
+msgstr "Segna come revisionata"
+
+#: includes/editor.php:347 assets/editor.js:237
+msgid "Some source terms or the parent page have no translation and were not copied."
+msgstr "Alcuni termini o la pagina genitore non hanno una traduzione e non sono stati copiati."
+
+#: includes/editor.php:355 assets/editor.js:202
+msgid "View trash"
+msgstr "Apri il cestino"
+
+#: includes/editor.php:358
+msgid "Open"
+msgstr "Apri"
+
+#: includes/editor.php:398 includes/term-editor.php:90
+msgid "Save and unlink"
+msgstr "Salva e scollega"
+
+#: includes/editor.php:360
+msgid "Save and create draft"
+msgstr "Salva e crea bozza"
+
+#: includes/editor.php:362 includes/term-editor.php:80
+#: includes/term-editor.php:85 assets/editor.js:218
+msgid "Translation unavailable for your account."
+msgstr "Questa traduzione non è accessibile con il tuo account."
+
+#: includes/editor.php:367 assets/editor.js:242
+msgid "Translate the new draft with AI"
+msgstr "Traduci la nuova bozza con l’AI"
+
+#: includes/editor.php:369 assets/editor.js:251
+msgid "AI source"
+msgstr "Lingua di partenza per l’AI"
+
+#: includes/editor.php:373 assets/editor.js:255
+msgid "Replace this draft with an AI translation"
+msgstr "Sostituisci la bozza con una traduzione AI"
+
+#: includes/editor.php:379
+msgid "AI translation: %s"
+msgstr "Traduzione AI: %s"
+
+#: includes/media.php:28
+msgid "Choose an attachment and a configured language."
+msgstr "Scegli un allegato e una lingua configurata."
+
+#: includes/media.php:54
+msgid "Alternative text"
+msgstr "Testo alternativo"
+
+#: includes/media.php:54
+msgid "Title"
+msgstr "Titolo"
+
+#: includes/media.php:54
+msgid "Caption"
+msgstr "Didascalia"
+
+#: includes/media.php:54
+msgid "Description"
+msgstr "Descrizione"
+
+#: includes/media.php:65
+msgid "Leave empty to use the original media text."
+msgstr "Lascia vuoto per usare il testo originale del file multimediale."
+
+#: includes/metadata.php:43
+msgid "A custom field could not be copied."
+msgstr "Impossibile copiare un campo personalizzato."
+
+#: includes/navigation.php:269
+msgid "Menu locations by language"
+msgstr "Posizioni dei menu per lingua"
+
+#: includes/navigation.php:275
+msgid "Use native assignment"
+msgstr "Usa il menu assegnato in WordPress"
+
+#: includes/navigation.php:275
+msgid "No menu"
+msgstr "Nessun menu"
+
+#: includes/navigation.php:283
+msgid "Save language assignments"
+msgstr "Salva i menu per lingua"
+
+#: includes/navigation.php:290
+msgid "You cannot change menu locations."
+msgstr "Non hai i permessi per modificare le posizioni dei menu."
+
+#: includes/queries.php:407
+msgid "Return content in the requested language, or all languages."
+msgstr "Restituisce i contenuti nella lingua richiesta o in tutte le lingue."
+
+#: includes/relationships.php:39
+msgid "The translation table could not be created."
+msgstr "Impossibile creare la tabella delle traduzioni."
+
+#: includes/relationships.php:203
+msgid "The translation group is invalid."
+msgstr "Il gruppo di traduzioni non è valido."
+
+#: includes/relationships.php:212
+msgid "The translation group does not exist."
+msgstr "Il gruppo di traduzioni non esiste."
+
+#: includes/relationships.php:217
+msgid "Translations must have the same post type or taxonomy."
+msgstr "Le traduzioni devono appartenere allo stesso tipo di contenuto o alla stessa tassonomia."
+
+#: includes/relationships.php:221
+msgid "This group already has a translation in that language."
+msgstr "Esiste già una traduzione in questa lingua."
+
+#: includes/relationships.php:235
+msgid "This object cannot be assigned a translation language."
+msgstr "Non è possibile assegnare una lingua a questo elemento."
+
+#: includes/relationships.php:277
+msgid "The translation relationship changed during the update. Reload and try again."
+msgstr "Il collegamento tra le traduzioni è cambiato durante l’aggiornamento. Ricarica la pagina e riprova."
+
+#: includes/relationships.php:281
+msgid "The translation relationship could not be saved. The group may already contain this language."
+msgstr "Impossibile salvare il collegamento. Il gruppo potrebbe già avere una traduzione in questa lingua."
+
+#: includes/relationships.php:321
+msgid "The translation relationship could not be removed."
+msgstr "Impossibile scollegare la traduzione."
+
+#: includes/relationships.php:364
+msgid "Use a new post when creating a translation."
+msgstr "Usa un nuovo contenuto per creare una traduzione."
+
+#: includes/relationships.php:369
+msgid "This post type is not configured for translation."
+msgstr "La traduzione non è attiva per questo tipo di contenuto."
+
+#: includes/relationships.php:378 includes/slugs.php:148
+msgid "The parent must use the same language."
+msgstr "L’elemento genitore deve essere nella stessa lingua."
+
+#: includes/relationships.php:401
+msgid "This taxonomy is not configured for translation."
+msgstr "La traduzione non è attiva per questa tassonomia."
+
+#: includes/relationships.php:429
+msgid "This term already exists in the requested language."
+msgstr "Questo termine esiste già nella lingua richiesta."
+
+#: includes/settings-screen.php:157
+msgid "Enable translations for the selected types. Existing items without a language use the default language. Create each translation from the list or editor. Unselected types remain shared."
+msgstr "Attiva le traduzioni per i tipi selezionati. I contenuti già presenti senza una lingua assegnata usano quella predefinita. Puoi creare ogni traduzione dall’elenco o dall’editor. I tipi non selezionati restano condivisi."
+
+#: includes/slugs.php:163
+msgid "Move child pages before changing the parent language."
+msgstr "Sposta le pagine figlie prima di cambiare la lingua della pagina genitore."
+
+#: includes/slugs.php:169
+msgid "This slug is already used in the target language."
+msgstr "Questo slug è già in uso nella lingua di destinazione."
+
+#: includes/term-editor.php:47
+msgid "Select a language above the list to create a term in that language."
+msgstr "Per creare un termine in una lingua, selezionala sopra l’elenco."
+
+#: includes/term-editor.php:61
+msgid "Correct the language of this term"
+msgstr "Correggi la lingua del termine"
+
+#: includes/term-editor.php:62
+msgid "This changes the language and URL of this term without creating a translation."
+msgstr "Cambieranno la lingua e l’URL del termine. Non verrà creata una traduzione."
+
+#: includes/term-editor.php:83
+msgid "Save and create translation"
+msgstr "Salva e crea traduzione"
+
+#: includes/term-editor.php:90
+msgid "Unlink this term"
+msgstr "Scollega questo termine"
+
+#: includes/term-editor.php:92
+msgid "Link an existing term"
+msgstr "Collega un termine esistente"
+
+#: includes/term-editor.php:94
+msgid "Search by name or slug"
+msgstr "Cerca per nome o slug"
+
+#: includes/term-editor.php:96
+msgid "No matching terms."
+msgstr "Nessun termine trovato."
+
+#: includes/term-editor.php:96
+msgid "Search failed. Try again."
+msgstr "Ricerca non riuscita. Riprova."
+
+#: includes/term-editor.php:97
+msgid "Matching terms"
+msgstr "Termini trovati"
+
+#: includes/term-editor.php:98
+msgid "Save and link"
+msgstr "Salva e collega"
+
+#: includes/term-editor.php:107
+msgid "Choose a valid term and translation language."
+msgstr "Scegli un termine e una lingua di traduzione validi."
+
+#: includes/term-editor.php:153
+msgid "The term relationship changed. Reload and try again."
+msgstr "Il collegamento del termine è cambiato. Ricarica la pagina e riprova."
+
+#: includes/term-editor.php:192
+msgid "Choose a term in the same taxonomy and unlink the current term before changing groups."
+msgstr "Scegli un termine della stessa tassonomia e scollega il termine attuale prima di cambiare gruppo."
+
+#: includes/term-editor.php:211
+msgid "You cannot create terms in this taxonomy."
+msgstr "Non hai i permessi per creare termini in questa tassonomia."
+
+#: includes/terms.php:158 includes/terms.php:176
+msgid "The parent term must use the same language."
+msgstr "Il termine genitore deve essere nella stessa lingua."
+
+#: includes/terms.php:172
+msgid "The term does not exist."
+msgstr "Il termine non esiste."
+
+#: includes/terms.php:180
+msgid "Move or reassign the child terms before changing this term language."
+msgstr "Sposta o riassegna i termini figli prima di cambiare la lingua di questo termine."
+
+#: includes/terms.php:184
+msgid "Another term already uses this slug in the target language."
+msgstr "Un altro termine usa già questo slug nella lingua di destinazione."
+
+#: includes/translation-content.php:157
+msgid "Text translation requires the current WordPress HTML API."
+msgstr "La traduzione del testo richiede una versione aggiornata dell’API HTML di WordPress."
+
+#: includes/translation-content.php:160
+msgid "The content is too large or contains reserved translation markers."
+msgstr "Il contenuto è troppo lungo o contiene marcatori riservati alla traduzione."
+
+#: includes/translation-content.php:174
+msgid "The AI response is not valid translation JSON."
+msgstr "La risposta dell’AI non è un JSON di traduzione valido."
+
+#: includes/translation-content.php:178
+msgid "The AI response does not match the requested segments."
+msgstr "La risposta dell’AI non corrisponde ai segmenti richiesti."
+
+#: includes/translation-content.php:183
+msgid "The AI response contains missing, unknown, or duplicate segments."
+msgstr "Nella risposta dell’AI ci sono segmenti mancanti, sconosciuti o duplicati."
+
+#: includes/translation-content.php:188
+msgid "The AI response contains unsupported markup or text."
+msgstr "La risposta dell’AI contiene codice o testo non supportato."
+
+#: includes/translation-content.php:193 includes/translation-content.php:198
+msgid "The AI response changed a protected placeholder."
+msgstr "La risposta dell’AI ha modificato un segnaposto protetto."
+
+#: includes/translation-content.php:205
+msgid "The AI response introduced an unknown placeholder."
+msgstr "La risposta dell’AI ha introdotto un segnaposto sconosciuto."
+
+#: includes/translation-jobs.php:22 includes/translation-jobs.php:26
+msgid "The translation job does not exist."
+msgstr "L’attività di traduzione non esiste."
+
+#: includes/translation-jobs.php:39
+msgid "You cannot edit this translation."
+msgstr "Non hai i permessi per modificare questa traduzione."
+
+#: includes/translation-jobs.php:72 includes/translation-jobs.php:80
+msgid "A translation is already being processed."
+msgstr "È già in corso una traduzione."
+
+#: includes/translation-jobs.php:107
+msgid "The source and translation are not valid posts."
+msgstr "L’originale e la traduzione non sono contenuti validi."
+
+#: includes/translation-jobs.php:110
+msgid "You cannot edit the source and translation."
+msgstr "Non hai i permessi per modificare l’originale e la traduzione."
+
+#: includes/translation-jobs.php:113
+msgid "AI translations can only be written to a draft or pending translation."
+msgstr "L’AI può tradurre solo bozze o traduzioni in attesa di revisione."
+
+#: includes/translation-jobs.php:118
+msgid "The posts must be linked translations in different languages."
+msgstr "I contenuti devono essere traduzioni collegate in lingue diverse."
+
+#: includes/translation-jobs.php:122
+msgid "You cannot translate one of the selected custom fields."
+msgstr "Non puoi tradurre uno dei campi personalizzati selezionati."
+
+#: includes/translation-jobs.php:142
+msgid "The translation language or group changed while translating."
+msgstr "La lingua o il gruppo sono cambiati durante la traduzione."
+
+#: includes/translation-jobs.php:165
+msgid "AI translation requires InnoDB for posts, postmeta, options, and translation relationships so concurrent edits can be protected."
+msgstr "Per tutelare le modifiche simultanee, la traduzione AI richiede InnoDB per le tabelle dei contenuti, dei metadati, delle opzioni e dei collegamenti tra traduzioni."
+
+#: includes/translation-jobs.php:200
+msgid "The translation job could not be saved."
+msgstr "Impossibile salvare l’attività di traduzione."
+
+#: includes/translation-jobs.php:247
+msgid "One text segment is too large for automatic translation. Split it into paragraphs first."
+msgstr "Un segmento è troppo lungo per la traduzione automatica. Dividilo in paragrafi."
+
+#: includes/translation-jobs.php:270
+msgid "The provider is temporarily unavailable. The translation will be retried."
+msgstr "Il fornitore è temporaneamente indisponibile. La traduzione verrà ritentata."
+
+#: includes/translation-jobs.php:307
+msgid "The source or translation changed. Start a new translation to use the latest content."
+msgstr "L’originale o la traduzione sono cambiati. Avvia una nuova traduzione per usare il contenuto aggiornato."
+
+#: includes/translation-jobs.php:311
+msgid "The translation exceeded its processing limit."
+msgstr "La traduzione ha superato il limite di elaborazione."
+
+#: includes/translation-jobs.php:373
+msgid "The translation could not be completed. The original content has been preserved."
+msgstr "Impossibile completare la traduzione. Il contenuto originale è rimasto invariato."
+
+#: includes/translation-jobs.php:386
+msgid "The translation could not acquire a database transaction."
+msgstr "Impossibile avviare una transazione nel database per la traduzione."
+
+#: includes/translation-jobs.php:391 includes/translation-jobs.php:403
+msgid "The source or translation changed while translating."
+msgstr "L’originale o la traduzione sono cambiati durante l’elaborazione."
+
+#: includes/translation-jobs.php:416
+msgid "A translated custom field could not be saved."
+msgstr "Impossibile salvare un campo personalizzato tradotto."
+
+#: includes/translation-jobs.php:429
+msgid "The translation lock expired before saving."
+msgstr "Il blocco della traduzione è scaduto prima del salvataggio."
+
+#: includes/translation-jobs.php:436 includes/translation-jobs.php:439
+msgid "The translated draft could not be saved."
+msgstr "Impossibile salvare la bozza tradotta."
+
+#: includes/translations.php:60 includes/translations.php:65
+msgid "A translation is already being created. Try again shortly."
+msgstr "È già in corso la creazione di una traduzione. Riprova tra poco."
+
+#: includes/editor.php:206 includes/translations.php:85
+msgid "Save a post before creating its translation."
+msgstr "Salva il contenuto prima di crearne la traduzione."
+
+#: includes/translations.php:127
+msgid "The translation could not be created."
+msgstr "Impossibile creare la traduzione."
+
+#: includes/translations.php:196
+msgid "Choose a different post of the same type."
+msgstr "Scegli un altro contenuto dello stesso tipo."
+
+#: includes/translations.php:199
+msgid "The existing post must already use the selected language."
+msgstr "Il contenuto esistente deve essere già nella lingua selezionata."
+
+#: includes/translations.php:210
+msgid "Unlink the existing post from its translation group first."
+msgstr "Prima scollega il contenuto esistente dal suo gruppo di traduzioni."
+
+#: includes/translations.php:240
+msgid "The post is not part of this translation group."
+msgstr "Il contenuto non appartiene a questo gruppo di traduzioni."
+
+#: includes/translations.php:250
+msgid "The translation relationship changed. Reload and try again."
+msgstr "Il collegamento tra le traduzioni è cambiato. Ricarica la pagina e riprova."
+
+#: includes/integrations/teca.php:47
+msgid "The Teca tour structure could not be copied. The translation was not created."
+msgstr "Impossibile copiare la struttura del percorso TECA. La traduzione non è stata creata."
+
+#: includes/integrations/teca.php:52
+msgid "The translated tour would have a different access rule. Check the Teca access settings."
+msgstr "Il percorso tradotto avrebbe regole di accesso diverse. Verifica le impostazioni di accesso di TECA."
+
+#: includes/integrations/teca.php:76
+msgid "Texts only"
+msgstr "Solo testi"
+
+#: includes/integrations/teca.php:79
+msgid "Create tour in %s"
+msgstr "Crea percorso in %s"
+
+#: includes/integrations/teca.php:81
+msgid "Create version"
+msgstr "Crea versione"
+
+#: includes/integrations/teca.php:100
+msgid "Some texts are available in %s. Create a separate tour to edit the slides in that language."
+msgstr "Alcuni testi sono disponibili in %s. Crea un percorso separato per modificare le slide in quella lingua."
+
+#: includes/integrations/woocommerce.php:101
+msgid "Choose a configured storefront language."
+msgstr "Scegli una lingua configurata per il negozio."
+
+#: includes/integrations/woocommerce.php:186
+#: includes/integrations/woocommerce.php:232
+msgid "Only simple and variable WooCommerce products can be translated."
+msgstr "In WooCommerce puoi tradurre soltanto prodotti semplici o variabili."
+
+#: includes/integrations/woocommerce.php:196
+msgid "Independent products cannot share a translation group. Create a translation from the original product."
+msgstr "I prodotti indipendenti non possono appartenere allo stesso gruppo di traduzioni. Crea la traduzione dal prodotto originale."
+
+#: includes/integrations/woocommerce.php:205
+msgid "Product translations share inventory and cannot be detached into independent products."
+msgstr "Le traduzioni di un prodotto condividono le giacenze e non possono essere scollegate per creare prodotti indipendenti."
+
+#: includes/integrations/woocommerce.php:219
+#: includes/integrations/woocommerce.php:306
+#: includes/integrations/woocommerce.php:413
+#: includes/integrations/woocommerce.php:437
+#: includes/integrations/woocommerce.php:455
+msgid "The original product is unavailable."
+msgstr "Il prodotto originale non è disponibile."
+
+#: includes/integrations/woocommerce.php:290
+#: includes/integrations/woocommerce.php:320
+msgid "Manage variations on the original product."
+msgstr "Gestisci le variazioni dal prodotto originale."
+
+#: includes/integrations/woocommerce.php:298
+msgid "Products with translations must remain simple or variable products."
+msgstr "I prodotti con traduzioni devono rimanere semplici o variabili."
+
+#: includes/integrations/woocommerce.php:309
+msgid "Change the product type on the original product."
+msgstr "Cambia il tipo di prodotto sul prodotto originale."
+
+#: includes/integrations/woocommerce.php:324
+msgid "Update inventory on the original product."
+msgstr "Aggiorna le giacenze sul prodotto originale."
+
+#: includes/integrations/woocommerce.php:419
+msgid "The requested quantity exceeds the shared inventory available for this product."
+msgstr "La quantità richiesta supera la disponibilità complessiva di questo prodotto."
+
+#: includes/integrations/woocommerce.php:512
+msgid "Shared product data"
+msgstr "Dati del prodotto condivisi"
+
+#: includes/integrations/woocommerce.php:518
+msgid "Price, inventory, SKU, shipping and variations are managed on the original product."
+msgstr "Prezzo, giacenze, SKU, spedizione e variazioni si gestiscono dal prodotto originale."
+
+#: includes/integrations/woocommerce.php:520
+msgid "Edit original product"
+msgstr "Modifica il prodotto originale"
+
+#: assets/editor.js:52
+msgid "Search by title in %s"
+msgstr "Cerca per titolo · %s"
+
+#: assets/editor.js:54
+msgid "Link an existing post"
+msgstr "Collega un contenuto esistente"
+
+#: assets/editor.js:63
+msgid "No available posts on this page."
+msgstr "Nessun contenuto disponibile in questa pagina."
+
+#: assets/editor.js:69 assets/editor.js:205 assets/editor.js:280
+msgid "(no title)"
+msgstr "(senza titolo)"
+
+#: assets/editor.js:74
+msgid "Previous"
+msgstr "Precedente"
+
+#: assets/editor.js:75
+msgid "Next"
+msgstr "Successiva"
+
+#: assets/editor.js:78
+msgid "Link %s"
+msgstr "Collega %s"
+
+#: assets/editor.js:114
+msgid "AI translation queued."
+msgstr "Traduzione AI in coda."
+
+#: assets/editor.js:115
+msgid "AI translation in progress."
+msgstr "Traduzione AI in corso."
+
+#: assets/editor.js:116
+msgid "AI translation ready. Reload the editor to review it."
+msgstr "Traduzione AI pronta. Ricarica l’editor per rivederla."
+
+#: assets/editor.js:117
+msgid "AI translation failed."
+msgstr "Traduzione AI non riuscita."
+
+#: assets/editor.js:118
+msgid "The post changed during translation. Your edits were preserved."
+msgstr "Il contenuto è cambiato durante la traduzione. Le tue modifiche sono state mantenute."
+
+#: assets/editor.js:123
+msgid "Reload editor"
+msgstr "Ricarica l’editor"
+
+#: assets/editor.js:124
+msgid "Save or discard your current edits before reloading."
+msgstr "Salva o scarta le modifiche prima di ricaricare."
+
+#: assets/editor.js:157
+msgid "Save or discard your changes before continuing."
+msgstr "Salva o scarta le modifiche prima di continuare."
+
+#: assets/editor.js:172
+msgid "The translation could not be saved."
+msgstr "Impossibile salvare la traduzione."
+
+#: assets/editor.js:180
+msgid "Try again"
+msgstr "Riprova"
+
+#: assets/editor.js:202
+msgid "Open %s"
+msgstr "Apri %s"
+
+#: assets/editor.js:209
+msgid "Missing"
+msgstr "Mancante"
+
+#: assets/editor.js:279
+msgid "Unlink “%1$s” (%2$s)? Both posts will remain available separately."
+msgstr "Scollegare «%1$s» (%2$s)? I due contenuti resteranno disponibili separatamente."
+
+#: assets/editor.js:214
+msgid "Create draft in %s"
+msgstr "Crea bozza · %s"
+
+#: assets/editor.js:224
+msgid "You are editing"
+msgstr "Stai modificando"
+
+#: assets/editor.js:226
+msgid "Translated from %s"
+msgstr "Traduzione da %s"
+
+#: assets/editor.js:231
+msgid "Save or discard your changes before continuing. Other versions open in a new tab."
+msgstr "Salva o scarta le modifiche prima di continuare. Le altre versioni si aprono in una nuova scheda."
+
+#: assets/editor.js:232
+msgid "Save the first draft to create or link translations."
+msgstr "Salva la prima bozza per creare o collegare le traduzioni."
+
+#: assets/editor.js:240
+msgid "New drafts copy the saved content in %s."
+msgstr "Le nuove bozze partono da una copia del contenuto salvato in %s."
+
+#: assets/editor.js:249
+msgid "Translate with AI"
+msgstr "Traduci con l’AI"
+
+#: assets/editor.js:257
+msgid "Replace this draft with an AI translation from %s?"
+msgstr "Sostituire la bozza con una traduzione AI da %s?"
+
+#: assets/editor.js:272
+msgid "Change language"
+msgstr "Cambia lingua"
+
+#: assets/editor.js:273
+msgid "Change this post from %1$s to %2$s? Its URL will change."
+msgstr "Cambiare la lingua di questo contenuto da %1$s a %2$s? Cambierà anche l’URL."
+
+#: assets/editor.js:294 assets/editor.js:315
+msgid "Translations · %s"
+msgstr "Traduzioni · %s"
+
+#: assets/editor.js:331
+msgid "You are publishing the %s version."
+msgstr "Stai pubblicando la versione in %s."
+
+#: assets/switcher.js:9
+msgid "Show current language"
+msgstr "Mostra la lingua attuale"
+
+#: assets/switcher.js:10
+msgid "Link missing translations to the language homepage"
+msgstr "Se manca la traduzione, rimanda alla homepage della lingua selezionata"
+
+#: assets/switcher.js:13
+msgid "Language links appear here when viewing the site."
+msgstr "Qui appariranno i collegamenti alle lingue sul sito."
+
+#: blocks/language-switcher/block.json
+msgctxt "block title"
+msgid "Languages"
+msgstr "Lingue"
+
+#: includes/term-editor.php:93
+msgid "Translation group: existing term ID"
+msgstr "Gruppo di traduzioni: ID di un termine esistente"
+
+#: includes/editor.php:383 assets/editor.js:262
+msgid "Advanced tools"
+msgstr "Strumenti avanzati"
+
+#: includes/editor.php:397 assets/editor.js:277
+msgid "Unlink %s"
+msgstr "Scollega %s"
+
+#: includes/admin-context.php:246
+msgid "All"
+msgstr "Tutte"

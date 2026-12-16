@@ -12,10 +12,27 @@ Native WordPress translations, language-aware URLs and optional AI assistance.
 
 == Description ==
 
-Development release 0.2.1. Translations are ordinary WordPress posts and terms
+Development release 0.3.0. Translations are ordinary WordPress posts and terms
 with stable IDs. Create a translation from the source editor, then edit the new
 draft in the same native Gutenberg or Classic editor. No separate translation
 editor is needed for posts and terms.
+
+With two or more languages, the admin toolbar selects the content language.
+Lists open in the site default language. Each tab keeps its own selection in
+the URL, independently of the user's interface language. Media and other
+shared screens remain unfiltered. All languages shows a language column and
+creates new content in the site default language. Empty Trash is only available
+from All languages because WordPress empties the entire post type's trash.
+
+Open another version from the Translations column or the editor language
+badge. Creating a linked draft copies the saved source. Search by title to
+link a separate post. Advanced tools let you correct the current post's
+language or unlink a translation. The editor follows the post's actual language
+even when an old bookmark carries a different selection.
+
+For Teca tours the visual editor has a language control. Texts only means
+translated strings are available while the slide structure is still shared.
+Create a separate version to edit that language's slides independently.
 
 Use Translations > Texts for interface strings and Translations > Languages and
 settings for language configuration (Traduzioni > Testi / Lingue e impostazioni).
@@ -240,11 +257,26 @@ php tests/audit-storage.php
 php tests/audit-ui.php <wordpress-core>
 php tests/audit-woocommerce.php
 php tests/audit-jobs.php <wordpress-core>
+php tests/audit-teca.php <wordpress-core>
+php tests/admin-navigation.php <wordpress-core>
+php tests/admin-post-list.php <wordpress-core>
 Run these as standalone CLI scripts, not through WP-CLI eval-file. They use
 in-memory persistence and selected core parsers, and do not replace the guarded
 WordPress, MySQL, HTTP and WooCommerce integration suites.
 
+Run node --test tests/admin-teca.cjs tests/admin-terms.cjs tests/editor-navigation.cjs tests/workspace-navigation.cjs
+with jsdom, React and the WordPress components, element, hooks and i18n packages
+available to Node.
+
 == Changelog ==
+
+= 0.3.0 =
+* Keep the selected content language across admin lists, editors and site links.
+* Show translations, publication status and language counts in native lists.
+* Open, create or link translations by title in Gutenberg and the Classic editor.
+* Filter page parents and translated terms by the document's language.
+* Distinguish translated texts from independent tours in the Teca editor.
+* Protect unsaved edits and require the all-languages view to empty the trash.
 
 = 0.2.1 =
 * Point Update URI to the Corsivo channel, so updates arrive through Corsivo Updater.

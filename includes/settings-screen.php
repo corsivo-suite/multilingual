@@ -154,7 +154,7 @@ function render_language_settings_page(): void {
 						<div class="cm-url-preview"><h3><?php esc_html_e( 'URL preview', 'corsivo-multilingual' ); ?></h3><div id="cm-url-examples" aria-live="polite"></div></div>
 					</section>
 					<section class="cm-panel" id="cm-panel-content" aria-labelledby="cm-tab-content">
-						<div class="cm-section-head"><h2><?php esc_html_e( 'What to translate', 'corsivo-multilingual' ); ?></h2><p class="description"><?php esc_html_e( 'Selected content has a separate version for each language. Everything else stays shared.', 'corsivo-multilingual' ); ?></p></div>
+						<div class="cm-section-head"><h2><?php esc_html_e( 'What to translate', 'corsivo-multilingual' ); ?></h2><p class="description"><?php esc_html_e( 'Enable translations for the selected types. Existing items without a language use the default language. Create each translation from the list or editor. Unselected types remain shared.', 'corsivo-multilingual' ); ?></p></div>
 						<div class="cm-fields-grid"><div><h3><?php esc_html_e( 'Content types', 'corsivo-multilingual' ); ?></h3><?php render_settings_content_choices( 'post_types', $post_types, $settings ); ?></div><div><h3><?php esc_html_e( 'Taxonomies', 'corsivo-multilingual' ); ?></h3><?php render_settings_content_choices( 'taxonomies', get_taxonomies( array( 'show_ui' => true ), 'objects' ), $settings ); ?></div></div>
 					</section>
 					<section class="cm-panel" id="cm-panel-advanced" aria-labelledby="cm-tab-advanced">

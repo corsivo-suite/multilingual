@@ -4,7 +4,7 @@ namespace Corsivo\Multilingual;
 
 defined('ABSPATH') || exit;
 
-function post_meta_policies(string $post_type): array
+function post_meta_policies(string $post_type, bool $for_copy = false): array
 {
     $policies = ['_thumbnail_id' => 'copy', '_wp_page_template' => 'copy'];
 
@@ -17,6 +17,9 @@ function post_meta_policies(string $post_type): array
     }
 
     $policies = apply_filters('corsivo_multilingual_post_meta_policies', $policies, $post_type);
+    if ($for_copy && is_array($policies)) {
+        $policies = apply_filters('corsivo_multilingual_copy_meta_policies', $policies, $post_type);
+    }
 
     return array_filter(is_array($policies) ? $policies : [], static function ($policy, $key) {
         return is_string($key) && (!str_starts_with($key, '_corsivo_') || in_array($key, ['_corsivo_seo_title', '_corsivo_seo_description', '_corsivo_seo_social_image', '_corsivo_seo_noindex'], true))
@@ -27,7 +30,7 @@ function post_meta_policies(string $post_type): array
 function copy_translation_metadata(int $source_id, int $target_id)
 {
     $language = object_language('post', $target_id);
-    foreach (post_meta_policies(get_post_type($source_id)) as $key => $policy) {
+    foreach (post_meta_policies(get_post_type($source_id), true) as $key => $policy) {
         if ($policy === 'ignore') {
             continue;
         }

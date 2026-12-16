@@ -1,0 +1,158 @@
+{
+    "translation-revision-date": "2026-12-16 00:00+0000",
+    "generator": "Corsivo Multilingual",
+    "domain": "corsivo-multilingual",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "corsivo-multilingual",
+                "lang": "it_IT",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Search by title in %s": [
+                "Cerca per titolo · %s"
+            ],
+            "Link an existing post": [
+                "Collega un contenuto esistente"
+            ],
+            "No available posts on this page.": [
+                "Nessun contenuto disponibile in questa pagina."
+            ],
+            "(no title)": [
+                "(senza titolo)"
+            ],
+            "Previous": [
+                "Precedente"
+            ],
+            "Next": [
+                "Successiva"
+            ],
+            "Link %s": [
+                "Collega %s"
+            ],
+            "AI translation queued.": [
+                "Traduzione AI in coda."
+            ],
+            "AI translation in progress.": [
+                "Traduzione AI in corso."
+            ],
+            "AI translation ready. Reload the editor to review it.": [
+                "Traduzione AI pronta. Ricarica l’editor per rivederla."
+            ],
+            "AI translation failed.": [
+                "Traduzione AI non riuscita."
+            ],
+            "The post changed during translation. Your edits were preserved.": [
+                "Il contenuto è cambiato durante la traduzione. Le tue modifiche sono state mantenute."
+            ],
+            "Reload editor": [
+                "Ricarica l’editor"
+            ],
+            "Save or discard your current edits before reloading.": [
+                "Salva o scarta le modifiche prima di ricaricare."
+            ],
+            "Save or discard your changes before continuing.": [
+                "Salva o scarta le modifiche prima di continuare."
+            ],
+            "The translation could not be saved.": [
+                "Impossibile salvare la traduzione."
+            ],
+            "Try again": [
+                "Riprova"
+            ],
+            "View trash": [
+                "Apri il cestino"
+            ],
+            "Open %s": [
+                "Apri %s"
+            ],
+            "Missing": [
+                "Mancante"
+            ],
+            "Create draft in %s": [
+                "Crea bozza · %s"
+            ],
+            "Translation unavailable for your account.": [
+                "Questa traduzione non è accessibile con il tuo account."
+            ],
+            "You are editing": [
+                "Stai modificando"
+            ],
+            "Translated from %s": [
+                "Traduzione da %s"
+            ],
+            "Save or discard your changes before continuing. Other versions open in a new tab.": [
+                "Salva o scarta le modifiche prima di continuare. Le altre versioni si aprono in una nuova scheda."
+            ],
+            "Save the first draft to create or link translations.": [
+                "Salva la prima bozza per creare o collegare le traduzioni."
+            ],
+            "The source changed since this translation was created or reviewed.": [
+                "L’originale è cambiato dopo la creazione o l’ultima revisione della traduzione."
+            ],
+            "Mark as reviewed": [
+                "Segna come revisionata"
+            ],
+            "Some source terms or the parent page have no translation and were not copied.": [
+                "Alcuni termini o la pagina genitore non hanno una traduzione e non sono stati copiati."
+            ],
+            "New drafts copy the saved content in %s.": [
+                "Le nuove bozze partono da una copia del contenuto salvato in %s."
+            ],
+            "Translate the new draft with AI": [
+                "Traduci la nuova bozza con l’AI"
+            ],
+            "Translate with AI": [
+                "Traduci con l’AI"
+            ],
+            "AI source": [
+                "Lingua di partenza per l’AI"
+            ],
+            "Replace this draft with an AI translation": [
+                "Sostituisci la bozza con una traduzione AI"
+            ],
+            "Replace this draft with an AI translation from %s?": [
+                "Sostituire la bozza con una traduzione AI da %s?"
+            ],
+            "Advanced tools": [
+                "Strumenti avanzati"
+            ],
+            "Correct the language of this post": [
+                "Correggi la lingua del contenuto"
+            ],
+            "This changes the language and URL of this post without creating a translation.": [
+                "Cambieranno la lingua e l’URL del contenuto. Non verrà creata una traduzione."
+            ],
+            "New language": [
+                "Nuova lingua"
+            ],
+            "Choose a language": [
+                "Scegli una lingua"
+            ],
+            "Change language": [
+                "Cambia lingua"
+            ],
+            "Change this post from %1$s to %2$s? Its URL will change.": [
+                "Cambiare la lingua di questo contenuto da %1$s a %2$s? Cambierà anche l’URL."
+            ],
+            "Unlink %s": [
+                "Scollega %s"
+            ],
+            "Unlink “%1$s” (%2$s)? Both posts will remain available separately.": [
+                "Scollegare «%1$s» (%2$s)? I due contenuti resteranno disponibili separatamente."
+            ],
+            "Translations · %s": [
+                "Traduzioni · %s"
+            ],
+            "Translations": [
+                "Traduzioni"
+            ],
+            "Content language": [
+                "Lingua dei contenuti"
+            ],
+            "You are publishing the %s version.": [
+                "Stai pubblicando la versione in %s."
+            ]
+        }
+    }
+}

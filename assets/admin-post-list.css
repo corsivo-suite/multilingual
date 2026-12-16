@@ -1,0 +1,131 @@
+.cm-list-languages {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0 22px;
+    margin: 14px 0 5px;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.cm-list-languages a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 5px;
+    padding: 8px 0 9px;
+    border-bottom: 3px solid transparent;
+    color: #50575e;
+    text-decoration: none;
+}
+
+.cm-list-languages span {
+    font-weight: 400;
+    color: #50575e;
+}
+
+.cm-list-languages a[aria-current] {
+    font-weight: 600;
+    color: #1d2327;
+    border-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.cm-list-languages a:is(:hover, :focus) {
+    color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.cm-list-language {
+    font-weight: 500;
+    color: #1d2327;
+}
+
+.cm-list-translations {
+    display: flex;
+    flex-flow: wrap;
+    gap: 5px 12px;
+}
+
+.cm-list-version {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 1px 5px;
+    max-width: 100%;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.cm-list-version b {
+    font-weight: 600;
+    letter-spacing: .02em;
+}
+
+.cm-list-version span {
+    font-size: 12px;
+}
+
+a.cm-list-version:is(:hover, :focus) span {
+    text-decoration: underline;
+}
+
+.cm-list-version.is-published span::before {
+    content: '✓ ';
+    color: #008a20;
+    font-weight: 600;
+}
+
+.cm-list-version.is-missing span::before {
+    content: '+ ';
+    font-weight: 600;
+}
+
+.cm-list-version.is-draft span::before {
+    content: '✎ ';
+    color: #996800;
+}
+
+.cm-list-version.is-trashed span {
+    color: #b32d2e;
+}
+
+.cm-list-trash-note {
+    display: inline-block;
+    line-height: 30px;
+    color: #50575e;
+}
+
+@media screen and (min-width: 783px) {
+    .fixed .column-cm_translations {
+        width: clamp(125px, 14%, 220px);
+    }
+
+    .fixed .column-cm_language {
+        width: clamp(76px, 8%, 120px);
+    }
+
+    .cm-list-languages ~ #posts-filter .fixed :is(.column-categories, .column-tags) {
+        width: 10%;
+    }
+}
+
+@media screen and (max-width: 782px) {
+    .cm-list-languages {
+        gap: 0 16px;
+    }
+
+    .cm-list-languages a {
+        padding: 11px 0;
+    }
+
+    .cm-list-languages ~ form .wp-list-table tr:not(.inline-edit-row) td:is(.column-cm_language, .column-cm_translations):not(.hidden) {
+        display: block;
+        padding-block: 4px;
+    }
+
+    .cm-list-version, .cm-list-version span {
+        font-size: 14px;
+    }
+
+    .cm-list-trash-note {
+        line-height: 1.4;
+        margin-block: 6px;
+    }
+}
