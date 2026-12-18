@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Corsivo Multilingual
  * Description: Native WordPress translations with language-aware queries and URLs.
- * Version: 0.3.0
+ * Version: 0.3.1
  * Author: Salvatore Corsi
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -16,7 +16,7 @@ namespace Corsivo\Multilingual;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '0.3.0';
+const VERSION = '0.3.1';
 const SETTINGS_OPTION = 'corsivo_multilingual_settings';
 
 require_once __DIR__ . '/includes/languages.php';
